@@ -1,0 +1,17 @@
+[
+ {
+  "id": "fablet",
+  "nom": "Indices F, estimation, STRUCTURE · M. Fablet",
+  "fichier": "data/fablet.json"
+ },
+ {
+  "id": "paysages",
+  "nom": "Génétique et génomique des paysages · I. Paz-Vinas",
+  "fichier": "data/paysages.json"
+ },
+ {
+  "id": "speciation",
+  "nom": "Spéciation, admixture, introgression · J. Varaldi",
+  "fichier": "data/speciation.json"
+ }
+]

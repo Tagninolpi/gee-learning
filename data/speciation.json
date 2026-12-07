@@ -1,0 +1,877 @@
+{
+ "nom": "Spéciation, admixture, introgression · J. Varaldi",
+ "groupes": [
+  {
+   "titre": "Sympatrie, allopatrie et isolement reproducteur",
+   "connaissances": [
+    17
+   ],
+   "relier": [
+    {
+     "terme": "Isolement reproducteur",
+     "def": "Absence de croisement entre deux lignées : cœur de la spéciation"
+    },
+    {
+     "terme": "Isolement pré-zygotique",
+     "def": "Avant le zygote : habitats différents, choix sexuels, choix de l'habitat"
+    },
+    {
+     "terme": "Isolement post-zygotique",
+     "def": "Après le zygote : hybrides F1 non viables, stériles ou contre-sélectionnés"
+    },
+    {
+     "terme": "Spéciation allopatrique",
+     "def": "Barrière physique, divergence indépendante, aucun flux de gènes : cas de référence"
+    },
+    {
+     "terme": "Spéciation péripatrique",
+     "def": "Petite partie de la population colonisant une niche isolée : effet fondateur (nouvelle île volcanique)"
+    },
+    {
+     "terme": "Spéciation parapatrique",
+     "def": "Colonisation d'une niche adjacente, populations en contact (ex. parasites et nouvel hôte)"
+    },
+    {
+     "terme": "Spéciation sympatrique",
+     "def": "Nouvelle espèce au sein de la population ancestrale, sans barrière : surtout théorique"
+    },
+    {
+     "terme": "Renforcement",
+     "def": "Si les hybrides sont désavantagés, la sélection favorise l'évitement de l'hybridation"
+    },
+    {
+     "terme": "Zones hybrides",
+     "def": "Sympatrie ou parapatrie secondaire : laboratoires pour étudier la spéciation"
+    }
+   ],
+   "ordres": [
+    {
+     "titre": "Le renforcement (Dobzhansky)",
+     "etapes": [
+      "Deux populations divergent en allopatrie",
+      "Elles se rencontrent et s'hybrident",
+      "Les hybrides sont désavantagés",
+      "La sélection favorise l'évitement de l'hybridation",
+      "L'isolement reproducteur augmente"
+     ],
+     "leurres": [
+      "Les hybrides sont favorisés par la sélection",
+      "Les deux populations fusionnent en une seule espèce"
+     ]
+    }
+   ],
+   "classements": [
+    {
+     "titre": "Quel mode géographique ?",
+     "colonnes": [
+      {
+       "nom": "Allopatrique",
+       "elements": [
+        "Barrière physique",
+        "Aucun flux de gènes"
+       ]
+      },
+      {
+       "nom": "Péripatrique",
+       "elements": [
+        "Petite population fondatrice",
+        "Nouvelle île volcanique"
+       ]
+      },
+      {
+       "nom": "Parapatrique",
+       "elements": [
+        "Niche adjacente",
+        "Parasites et nouvel hôte"
+       ]
+      },
+      {
+       "nom": "Sympatrique",
+       "elements": [
+        "Pas de barrière géographique",
+        "Surtout théorique, peu d'exemples"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Pourquoi l'isolement pré-zygotique est-il plus fort chez les taxons sympatriques que chez les allopatriques ?",
+     "bonne": "Renforcement : les hybrides désavantagés favorisent l'évitement de l'hybridation (Coyne et Orr 1989, Drosophila)",
+     "fausses": [
+      "Parce que les flux de gènes augmentent la divergence",
+      "Parce que la sympatrie supprime la sélection",
+      "Parce que les barrières physiques persistent"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Avec des flux de gènes, quelle signature génomique attend-on ?",
+     "bonne": "Divergence hétérogène : Fst faible partout sauf sur les loci de l'isolement reproducteur",
+     "fausses": [
+      "Fst élevé uniformément",
+      "Aucune divergence nulle part",
+      "Fst nul sur les loci d'isolement"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Pourquoi les flux de gènes compliquent-ils la spéciation ?",
+     "bonne": "Recombinaison et migrants homogénéisent les génomes : une sélection ou un isolement assez forts sont nécessaires",
+     "fausses": [
+      "Ils accélèrent toujours la divergence",
+      "Ils n'ont aucun effet",
+      "Ils suppriment la sélection"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quel mode de spéciation est surtout théorique, avec peu d'exemples ?",
+     "bonne": "La spéciation sympatrique",
+     "fausses": [
+      "L'allopatrique",
+      "La péripatrique",
+      "La parapatrique"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "Deux modèles : écologique et non-écologique",
+   "connaissances": [
+    18
+   ],
+   "relier": [
+    {
+     "terme": "Spéciation écologique",
+     "def": "Sélection divergente entre environnements contrastés ; causes extrinsèques"
+    },
+    {
+     "terme": "Spéciation non-écologique",
+     "def": "Mutations indépendantes fixées par dérive ou sélection non divergente ; causes intrinsèques"
+    },
+    {
+     "terme": "Isolement du modèle écologique",
+     "def": "Sous-produit de l'adaptation locale (pré- ou post-zygotique)"
+    },
+    {
+     "terme": "Hybride dans le modèle écologique",
+     "def": "F1 mal adapté aux deux milieux : fitness faible"
+    },
+    {
+     "terme": "Hybride dans le modèle non-écologique",
+     "def": "Incompatible car des allèles jamais co-évolués interagissent mal"
+    },
+    {
+     "terme": "Exemples du modèle écologique",
+     "def": "Forme du bec adaptée aux ressources ; épinoches marines contre eau douce"
+    },
+    {
+     "terme": "Exemples du modèle non-écologique",
+     "def": "Modèle de Dobzhansky-Muller ; Xiphophorus ; conflits évolutifs"
+    },
+    {
+     "terme": "DA (divergent adaptation)",
+     "def": "Populations qui s'adaptent à des optimums différents (modèle écologique)"
+    },
+    {
+     "terme": "SO (shared optimum)",
+     "def": "Populations qui évoluent vers le même optimum phénotypique, sans divergence adaptative"
+    },
+    {
+     "terme": "Anderson et Weir 2022",
+     "def": "Vertébrés allopatriques : probabilité de DA faible (~0,1), de SO forte (~0,9)"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "Écologique ou non-écologique ?",
+     "colonnes": [
+      {
+       "nom": "Écologique (extrinsèque)",
+       "elements": [
+        "Sélection divergente",
+        "Adaptation à des milieux différents",
+        "Épinoches marines contre eau douce"
+       ]
+      },
+      {
+       "nom": "Non-écologique (intrinsèque)",
+       "elements": [
+        "Mutations indépendantes",
+        "Incompatibilités entre allèles non co-évolués",
+        "Xiphophorus"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Anderson et Weir (2022) : quelle conclusion ?",
+     "bonne": "La probabilité de DA est faible et celle de SO forte : la spéciation écologique n'est pas forcément la règle",
+     "fausses": [
+      "La spéciation écologique est quasi universelle",
+      "Les causes intrinsèques sont rares",
+      "DA et SO sont équiprobables"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Dans le modèle non-écologique, d'où vient l'isolement reproducteur ?",
+     "bonne": "De mutations indépendantes dans chaque population, sans sélection divergente entre milieux",
+     "fausses": [
+      "De l'adaptation à des milieux différents",
+      "Du choix de l'habitat",
+      "D'un hybride mal adapté aux deux milieux"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Qu'est-ce qu'un hybride F1 dans le modèle écologique ?",
+     "bonne": "Un individu mal adapté aux deux milieux, donc de fitness faible",
+     "fausses": [
+      "Un individu supérieur aux deux parents",
+      "Un individu parfaitement neutre",
+      "Un individu stérile uniquement"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": [
+    {
+     "titre": "Modèle non-écologique",
+     "vraies": [
+      "Pas de sélection divergente entre milieux",
+      "Mutations indépendantes dans chaque population",
+      "Causes intrinsèques",
+      "Les hybrides sont incompatibles car les allèles n'ont jamais évolué ensemble"
+     ],
+     "fausse": "Il n'y a aucune sélection d'aucune sorte",
+     "expl": "« Non-écologique » = sans sélection divergente entre milieux, pas absence totale de sélection."
+    }
+   ]
+  },
+  {
+   "titre": "Interactions de Bateson-Dobzhansky-Muller",
+   "connaissances": [
+    19
+   ],
+   "relier": [
+    {
+     "terme": "BDM",
+     "def": "Épistasie négative entre allèles de loci différents évolués dans deux populations séparées"
+    },
+    {
+     "terme": "Rôle des BDM",
+     "def": "Mécanisme de base de l'isolement post-zygotique"
+    },
+    {
+     "terme": "Épistasie",
+     "def": "Interaction entre allèles de loci différents (flèche verte du schéma)"
+    },
+    {
+     "terme": "Interaction à un même locus",
+     "def": "Dominance, récessivité (flèche noire)"
+    },
+    {
+     "terme": "Allèle pris isolément",
+     "def": "Neutre ou favorable dans son fond génétique d'origine"
+    },
+    {
+     "terme": "Hybride BDM",
+     "def": "Porte a et b jamais testés ensemble par la sélection : effet plutôt délétère"
+    },
+    {
+     "terme": "Pas de vallée de fitness",
+     "def": "Chaque population reste en bonne santé tout au long de son évolution"
+    },
+    {
+     "terme": "Effet boule de neige",
+     "def": "Les interactions possibles croissent plus vite (quadratique) que le nombre de loci divergents"
+    },
+    {
+     "terme": "D. mauritiana × D. simulans",
+     "def": "Environ 100 gènes contribuent à la stérilité des mâles hybrides (séparées depuis ~500 000 ans)"
+    },
+    {
+     "terme": "xmrk",
+     "def": "Gène producteur des taches (oncogène) de Xiphophorus maculatus"
+    },
+    {
+     "terme": "R(Diff)",
+     "def": "Régulateur de la prolifération des cellules pigmentaires ; allèle hellerii récessif"
+    },
+    {
+     "terme": "Tumeur chez Xiphophorus",
+     "def": "Backcross : xmrk et R(Diff) hellerii/hellerii : épistasie négative"
+    },
+    {
+     "terme": "Frayer et al. 2025",
+     "def": "BDM identifiées : éléments égoïstes 54,3 %, conflit hôte-pathogène 17,4 %, adaptation 3,3 %"
+    },
+    {
+     "terme": "BDM dans une espèce",
+     "def": "Corbett-Detig 2013, D. melanogaster : 22 paires d'allèles incompatibles"
+    }
+   ],
+   "ordres": [
+    {
+     "titre": "Principe d'une incompatibilité BDM",
+     "etapes": [
+      "Population ancestrale AA BB",
+      "Apparition d'une barrière : évolution indépendante",
+      "Mutation a fixée dans la population 1, mutation b dans la population 2",
+      "Disparition de la barrière : hybridation",
+      "L'hybride porte a et b : incompatibilité (épistasie négative)"
+     ],
+     "leurres": [
+      "Chaque population traverse une vallée de fitness",
+      "Sélection divergente entre deux milieux"
+     ]
+    }
+   ],
+   "classements": [],
+   "qcm": [
+    {
+     "q": "Dans une BDM, que se passe-t-il pour les allèles a et b ?",
+     "bonne": "Chacun est bon dans son fond d'origine ; c'est leur combinaison dans l'hybride qui est délétère",
+     "fausses": [
+      "a et b sont délétères dans leur population d'origine",
+      "a et b interagissent au même locus",
+      "a et b sont maintenus par sélection divergente"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Xiphophorus : F1 bénin, mais certains descendants du backcross avec hellerii développent une tumeur. Explication ?",
+     "bonne": "Épistasie négative entre xmrk (maculatus) et R(Diff) (hellerii, récessif)",
+     "fausses": [
+      "Mutation de novo de xmrk",
+      "Dérive génétique",
+      "Sélection divergente entre milieux"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quelle cause domine parmi les BDM identifiées (Frayer 2025) ?",
+     "bonne": "Les éléments génétiques égoïstes (54,3 %)",
+     "fausses": [
+      "L'adaptation",
+      "La dérive développementale",
+      "La duplication de gènes"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Pourquoi parle-t-on d'effet boule de neige ?",
+     "bonne": "Le nombre d'interactions possibles croît plus vite que le nombre de loci divergents",
+     "fausses": [
+      "Chaque locus ne double que le nombre d'interactions",
+      "Les incompatibilités disparaissent avec le temps",
+      "Il dépend de la sélection divergente"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Les BDM existent-elles au sein d'une même espèce ?",
+     "bonne": "Oui : 22 paires d'allèles incompatibles chez D. melanogaster (Corbett-Detig 2013)",
+     "fausses": [
+      "Non, seulement entre espèces",
+      "Seulement chez les plantes",
+      "Seulement après spéciation complète"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "Règle de Haldane et théorie de la dominance",
+   "connaissances": [
+    20
+   ],
+   "relier": [
+    {
+     "terme": "Règle de Haldane",
+     "def": "Si un sexe est absent, rare ou stérile chez les hybrides, c'est le sexe hétérogamétique"
+    },
+    {
+     "terme": "Hétérogamétique XX / XY",
+     "def": "Le mâle : mammifères, la plupart des insectes"
+    },
+    {
+     "terme": "Hétérogamétique ZZ / ZW",
+     "def": "La femelle : lépidoptères, oiseaux, crustacés"
+    },
+    {
+     "terme": "Théorie de la dominance",
+     "def": "Applique les BDM à un locus de l'X et un locus autosomique"
+    },
+    {
+     "terme": "Sexe hémizygote",
+     "def": "Affecté par tous les allèles de l'X incompatibles, dominants ou récessifs"
+    },
+    {
+     "terme": "Sexe homozygote (XX)",
+     "def": "Affecté seulement par les allèles dominants (un récessif est masqué)"
+    },
+    {
+     "terme": "Épistasie indispensable",
+     "def": "Un allèle délétère seul sur l'X serait éliminé dans l'espèce ; l'effet naît de la combinaison X × autosome"
+    },
+    {
+     "terme": "Prédiction 1",
+     "def": "Le sexe hétérogamétique subit la règle (mâle XY ou femelle ZW) : vérifiée"
+    },
+    {
+     "terme": "Prédiction 2",
+     "def": "Le sexe hétérogamétique est plus rapidement affecté par la divergence"
+    },
+    {
+     "terme": "Stérilité contre inviabilité",
+     "def": "La stérilité des hybrides évolue plus vite que leur inviabilité"
+    }
+   ],
+   "ordres": [
+    {
+     "titre": "Croisement XA2XA2 B2B2 × XA1Y B1B1",
+     "etapes": [
+      "Croisement femelle espèce 2 × mâle espèce 1",
+      "Femelle F1 XA1XA2 B1B2 : A2 récessif masqué par A1",
+      "Mâle F1 XA2Y B1B2 : A2 s'exprime avec B1",
+      "Incompatibilité chez le mâle seulement",
+      "Mâles hybrides stériles ou non viables"
+     ],
+     "leurres": [
+      "La femelle F1 est affectée car elle a deux copies de l'X",
+      "Le mâle F1 porte A1 qui masque A2"
+     ]
+    }
+   ],
+   "classements": [
+    {
+     "titre": "Quel sexe hybride est touché ?",
+     "colonnes": [
+      {
+       "nom": "Mâle (XY)",
+       "elements": [
+        "Mammifères",
+        "Drosophila"
+       ]
+      },
+      {
+       "nom": "Femelle (ZW)",
+       "elements": [
+        "Oiseaux",
+        "Lépidoptères"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Chez les oiseaux, quel sexe hybride est le plus touché selon la règle de Haldane ?",
+     "bonne": "La femelle (ZW), sexe hétérogamétique",
+     "fausses": [
+      "Le mâle (ZZ)",
+      "Les deux sexes également",
+      "Le sexe homozygote"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Pourquoi le mâle XY est-il touché dans le modèle de la dominance ?",
+     "bonne": "Hémizygote pour l'X, il exprime tout allèle de l'X incompatible, même récessif",
+     "fausses": [
+      "Il porte deux copies de l'X",
+      "Il est homozygote",
+      "Les récessifs sont masqués chez lui"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Pourquoi un allèle délétère seul sur l'X ne suffit-il pas à expliquer la règle ?",
+     "bonne": "Il serait éliminé par la sélection dans l'espèce : l'effet vient de la combinaison avec un locus autosomique non co-évolué",
+     "fausses": [
+      "Il n'est jamais exprimé",
+      "Il n'est présent que chez les femelles",
+      "Il est toujours favorable"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quelle est la prédiction 2 de la théorie de la dominance ?",
+     "bonne": "Le sexe hétérogamétique est plus rapidement affecté au cours de la divergence",
+     "fausses": [
+      "L'inviabilité évolue avant la stérilité",
+      "Les deux sexes sont affectés en même temps",
+      "Le sexe homozygote est affecté en premier"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": [
+    {
+     "titre": "Règle de Haldane",
+     "vraies": [
+      "Elle concerne le sexe hétérogamétique",
+      "Elle s'explique par la théorie de la dominance appliquée aux BDM",
+      "Elle est quasi universelle (Drosophila, mammifères, oiseaux, lépidoptères)"
+     ],
+     "fausse": "Elle touche toujours le mâle, quelle que soit la détermination du sexe",
+     "expl": "Chez les ZW (oiseaux, lépidoptères), c'est la femelle qui est touchée."
+    }
+   ]
+  },
+  {
+   "titre": "Conflits évolutifs et spéciation",
+   "connaissances": [
+    21
+   ],
+   "relier": [
+    {
+     "terme": "Conflit intragénomique",
+     "def": "Un élément égoïste favorise sa propre transmission au détriment du reste du génome"
+    },
+    {
+     "terme": "Course aux armements",
+     "def": "Élément égoïste contre suppresseur, indépendante dans chaque population"
+    },
+    {
+     "terme": "Systèmes à 2 loci",
+     "def": "Distorteur et suppresseur, spécifiques de chaque population"
+    },
+    {
+     "terme": "Hybride et conflit",
+     "def": "Le suppresseur peut être absent ou inefficace sur le distorteur de l'autre population : stérilité ou inviabilité"
+    },
+    {
+     "terme": "Éléments égoïstes et BDM",
+     "def": "Expliquent 54,3 % des BDM identifiées"
+    },
+    {
+     "terme": "Distorteur de ségrégation",
+     "def": "Allèle qui manipule la méiose pour être transmis à plus de 50 % des gamètes"
+    },
+    {
+     "terme": "Drosophila testacea",
+     "def": "Mâles donnant plus de 95 % de filles : un X distorteur élimine les gamètes porteurs du Y"
+    },
+    {
+     "terme": "Suppresseur",
+     "def": "Mutation résistante sur le Y ou les autosomes, avantagée quand le sex-ratio est déséquilibré"
+    },
+    {
+     "terme": "Distorsion cryptique",
+     "def": "Distorsion supprimée dans l'espèce, révélée chez l'hybride ou après introgression"
+    },
+    {
+     "terme": "Poison-antidote",
+     "def": "Distorteur (poison) et suppresseur (antidote) co-évolués"
+    },
+    {
+     "terme": "Tao, Hartl et Laurie 2001",
+     "def": "Introgression de D. mauritiana dans D. simulans : 14 lignées distordues, région de moins de 80 kb"
+    },
+    {
+     "terme": "Éléments transposables",
+     "def": "Parasites du génome (gènes égoïstes), régulés par des petits ARN transmis par l'œuf"
+    },
+    {
+     "terme": "Dysgénèse hybride",
+     "def": "Mâle porteur de l'ET × femelle sans l'ET : pas de petits ARN dans l'œuf, l'ET prolifère dans la F1"
+    },
+    {
+     "terme": "Conflit nucléo-cytoplasmique",
+     "def": "Gènes du noyau contre gènes cytoplasmiques (mitochondrie)"
+    }
+   ],
+   "ordres": [
+    {
+     "titre": "Logique d'un conflit évolutif",
+     "etapes": [
+      "Un élément égoïste favorise sa propre transmission",
+      "Sélection de suppresseurs (résistance)",
+      "Chaque population suit sa propre séquence distorteur / suppresseur",
+      "Rencontre des populations : hybrides",
+      "Suppresseur absent ou inefficace : conflit révélé (stérilité, inviabilité)"
+     ],
+     "leurres": [
+      "Sélection divergente entre deux milieux",
+      "Fixation d'un allèle neutre par dérive"
+     ]
+    },
+    {
+     "titre": "Dysgénèse hybride",
+     "etapes": [
+      "Croisement d'un mâle porteur de l'ET avec une femelle sans l'ET",
+      "L'œuf ne contient pas les petits ARN régulateurs",
+      "Les ET prolifèrent sans contrôle dans la F1",
+      "Phénotype atrophié : dysgénèse"
+     ],
+     "leurres": [
+      "La mère transmet des petits ARN régulateurs",
+      "Les ET sont éliminés dans la F1"
+     ]
+    }
+   ],
+   "classements": [],
+   "qcm": [
+    {
+     "q": "Comment un distorteur de ségrégation crée-t-il une incompatibilité entre populations ?",
+     "bonne": "Chaque population a co-évolué son suppresseur ; chez l'hybride le suppresseur peut manquer et le distorteur s'exprime",
+     "fausses": [
+      "Le distorteur est toujours neutre chez l'hybride",
+      "Le suppresseur est identique chez toutes les populations",
+      "Il ne s'exprime que dans l'espèce parentale"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Pourquoi un suppresseur est-il fortement sélectionné quand le sex-ratio devient très déséquilibré ?",
+     "bonne": "Toute mutation résistante sur le Y ou les autosomes est très avantagée",
+     "fausses": [
+      "Le distorteur disparaît spontanément",
+      "Les mâles deviennent plus nombreux",
+      "La dérive fixe le suppresseur"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Dysgénèse hybride : pourquoi seule une direction du croisement pose-t-elle problème ?",
+     "bonne": "La régulation passe par des petits ARN maternels transmis par l'œuf : une femelle sans l'ET ne les transmet pas",
+     "fausses": [
+      "Le père transmet toujours les petits ARN",
+      "Les ET n'existent que chez les femelles",
+      "L'œuf élimine les ET"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Pourquoi les conflits évolutifs sont-ils de bons moteurs de spéciation ?",
+     "bonne": "Ils fournissent des loci à évolution rapide, spécifiques à chaque population, sans changement environnemental nécessaire",
+     "fausses": [
+      "Ils nécessitent des milieux différents",
+      "Ils empêchent la divergence",
+      "Ils ne concernent que les autosomes"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Que montre l'expérience de Tao, Hartl et Laurie (2001) ?",
+     "bonne": "En retirant le suppresseur par introgression, la distorsion s'exprime : système poison-antidote lié à l'isolement reproducteur",
+     "fausses": [
+      "Que le distorteur n'existe pas chez D. simulans",
+      "Que la distorsion est toujours visible dans l'espèce",
+      "Que le suppresseur est sur l'X"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": [
+    {
+     "titre": "Conflits évolutifs",
+     "vraies": [
+      "Les systèmes distorteur / suppresseur sont spécifiques de chaque population",
+      "Les éléments transposables sont des gènes égoïstes",
+      "Une distorsion peut rester cryptique dans l'espèce",
+      "Ils expliquent une grande part des BDM connues"
+     ],
+     "fausse": "Ils nécessitent une sélection divergente entre milieux",
+     "expl": "Ils agissent par co-évolution intrinsèque dans chaque population, sans changement de milieu."
+    }
+   ]
+  },
+  {
+   "titre": "Îlots de différenciation",
+   "connaissances": [
+    22
+   ],
+   "relier": [
+    {
+     "terme": "Îlot de différenciation",
+     "def": "Région à Fst élevé dans un génome à Fst faible : loci de l'isolement reproducteur et sites liés"
+    },
+    {
+     "terme": "Pourquoi des îlots ?",
+     "def": "Les loci neutres traversent la barrière, pas les loci de l'isolement : seules les régions liées restent différenciées"
+    },
+    {
+     "terme": "Locus neutre (B/b)",
+     "def": "Flux de gènes attendu"
+    },
+    {
+     "terme": "Locus d'isolement (A/a)",
+     "def": "Absence de flux attendue, région différenciée"
+    },
+    {
+     "terme": "Recombinaison",
+     "def": "Découpe les génomes en blocs : seul le voisinage du locus sélectionné garde son origine"
+    },
+    {
+     "terme": "Scénario avec flux dès le début",
+     "def": "Petits pics de Fst qui apparaissent puis grandissent"
+    },
+    {
+     "terme": "Scénario allopatrie puis contact",
+     "def": "Fst élevé partout, puis effacé par les flux sauf autour des loci d'isolement"
+    },
+    {
+     "terme": "Croisements en laboratoire",
+     "def": "Rétrocroiser, sélectionner le phénotype à chaque génération, génotyper les recombinants"
+    },
+    {
+     "terme": "Scan de divergence génomique",
+     "def": "Calculer le Fst le long du génome pour repérer les pics (séquençage NGS)"
+    },
+    {
+     "terme": "Contraste de paires d'espèces",
+     "def": "Régions divergeant de la même façon dans plusieurs paires indépendantes : candidates"
+    },
+    {
+     "terme": "Zones hybrides et clines",
+     "def": "Transect : les loci sous sélection ont des clines plus abrupts que la moyenne"
+    },
+    {
+     "terme": "Parulines (Vermivora)",
+     "def": "Fst nucléaire moyen de 0,0045 mais 6 régions très divergentes (gènes de plumage, ex. ASIP)"
+    },
+    {
+     "terme": "Épinoches (Jones 2012)",
+     "def": "Colonisations indépendantes de l'eau douce ; région du chromosome IV (EDA, plaques) ; allèles de 1 à 14 millions d'années"
+    },
+    {
+     "terme": "Mimulus aurantiacus",
+     "def": "Cline abrupt de la couleur (MaMyb2) contre cline moyen étalé sur 426 loci"
+    },
+    {
+     "terme": "Souris du Danemark",
+     "def": "Récepteurs olfactifs sous sélection dans la zone hybride, préférences d'accouplement assortatives"
+    }
+   ],
+   "ordres": [
+    {
+     "titre": "Pourquoi des îlots de différenciation ?",
+     "etapes": [
+      "Un migrant produit un F1 qui se rétrocroise avec la population locale",
+      "La recombinaison découpe les génomes en blocs",
+      "Les allèles neutres passent d'un milieu à l'autre",
+      "L'allèle de l'autre espèce au locus d'isolement est contre-sélectionné",
+      "Seule la région liée au locus d'isolement reste différenciée (îlot)"
+     ],
+     "leurres": [
+      "Tous les loci restent différenciés de façon homogène",
+      "Les loci neutres sont bloqués par la barrière"
+     ]
+    }
+   ],
+   "classements": [
+    {
+     "titre": "Quelle approche pour identifier les îlots ?",
+     "colonnes": [
+      {
+       "nom": "Croisements en laboratoire",
+       "elements": [
+        "Xiphophorus (xmrk et R(Diff))",
+        "D. simulans × D. mauritiana"
+       ]
+      },
+      {
+       "nom": "Scan de divergence génomique",
+       "elements": [
+        "Parulines",
+        "Fst le long du génome"
+       ]
+      },
+      {
+       "nom": "Contraste de paires d'espèces",
+       "elements": [
+        "Épinoches marines contre eau douce",
+        "Régions qui divergent de la même façon"
+       ]
+      },
+      {
+       "nom": "Zones hybrides et clines",
+       "elements": [
+        "Mimulus aurantiacus",
+        "Souris du Danemark",
+        "Transect avec clines de fréquences alléliques"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Fst moyen très faible (0,0045) mais six régions très divergentes chez les parulines. Interprétation ?",
+     "bonne": "Hybridation abondante : seuls des îlots autour de loci de l'isolement restent différenciés",
+     "fausses": [
+      "Les deux espèces sont identiques",
+      "Absence de sélection",
+      "Fst élevé partout"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Dans une zone hybride, comment reconnaît-on un locus sous sélection divergente ?",
+     "bonne": "À un cline plus abrupt que la moyenne des loci",
+     "fausses": [
+      "À un cline plus étalé",
+      "À une fréquence uniforme",
+      "À un Fst nul"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Pourquoi un Fst élevé local ne prouve-t-il pas à lui seul un gène de spéciation ?",
+     "bonne": "Les îlots de différenciation peuvent avoir d'autres causes",
+     "fausses": [
+      "Le Fst est toujours faible",
+      "La recombinaison est nulle",
+      "Il dépend du séquençage"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quel est le principe d'un scan de divergence génomique ?",
+     "bonne": "Séquencer des individus d'espèces en formation et calculer le Fst le long du génome pour repérer les pics",
+     "fausses": [
+      "Croiser des espèces pendant plusieurs générations",
+      "Échantillonner un transect à travers une zone hybride",
+      "Comparer plusieurs paires d'espèces indépendantes"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quelle est la logique du contraste de paires d'espèces (épinoches, Jones 2012) ?",
+     "bonne": "Les régions qui divergent de la même façon dans plusieurs paires indépendantes sont de bonnes candidates",
+     "fausses": [
+      "Un seul scan de Fst suffit",
+      "La divergence y est toujours neutre",
+      "Les croisements y sont impossibles"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": [
+    {
+     "titre": "Îlots de différenciation",
+     "vraies": [
+      "Le Fst y est élevé alors qu'il est faible dans le reste du génome",
+      "Ils contiennent ou sont liés aux loci de l'isolement reproducteur",
+      "Ils s'élargissent avec le temps",
+      "Un Fst moyen faible n'exclut pas leur existence"
+     ],
+     "fausse": "Ils n'apparaissent qu'en allopatrie complète, sans aucun flux de gènes",
+     "expl": "Ils se forment justement quand il y a des flux de gènes : la recombinaison efface la différenciation ailleurs."
+    }
+   ]
+  }
+ ]
+}

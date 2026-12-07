@@ -1,0 +1,1504 @@
+{
+ "nom": "Génétique et génomique des paysages · I. Paz-Vinas",
+ "groupes": [
+  {
+   "titre": "Notion de paysage et écologie du paysage",
+   "connaissances": [
+    5
+   ],
+   "relier": [
+    {
+     "terme": "Paysage",
+     "def": "Territoire hétérogène composé d'ensembles d'écosystèmes en interaction, en constante évolution"
+    },
+    {
+     "terme": "Niveau d'organisation du paysage",
+     "def": "Supérieur à l'écosystème, plus petit qu'un biome ; facteurs naturels et/ou humains"
+    },
+    {
+     "terme": "Écologie du paysage",
+     "def": "Étude des processus écologiques à l'échelle des paysages ; discipline intégrative"
+    },
+    {
+     "terme": "Trois niveaux de biodiversité",
+     "def": "Écosystémique (milieux), spécifique (espèces), génétique (gènes et génomes)"
+    },
+    {
+     "terme": "Dynamiques éco-évolutives",
+     "def": "Rétroactions dans les deux sens entre gènes, phénotypes, populations, communautés et écosystèmes"
+    },
+    {
+     "terme": "Mosaïque d'habitats",
+     "def": "Habitats connectés par des flux d'organismes, de matière et de gènes"
+    },
+    {
+     "terme": "Imbrication des paysages",
+     "def": "Riverscape ⊂ catchment ⊂ landscape"
+    },
+    {
+     "terme": "Contexte socio-écologique",
+     "def": "Climat, géomorphologie, perturbations (sécheresse, crues, feux), économie, gouvernance"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "Principe de l'écologie du paysage",
+     "colonnes": [
+      {
+       "nom": "Hétérogénéité",
+       "elements": [
+        "Biodiversité non répartie uniformément",
+        "Glacier contre forêt tropicale"
+       ]
+      },
+      {
+       "nom": "Non-aléatoire",
+       "elements": [
+        "Gradients géographiques de latitude et d'altitude",
+        "Le nombre d'espèces diminue avec l'altitude",
+        "Facteurs environnementaux (eau dans un désert)"
+       ]
+      },
+      {
+       "nom": "Dynamique",
+       "elements": [
+        "Variable dans l'espace et dans le temps",
+        "Le Sahara était vert il y a 6000 ans"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Le Sahara était vert il y a 6000 ans. Quel principe illustre-t-il ?",
+     "bonne": "La biodiversité est dynamique : variable dans le temps comme dans l'espace",
+     "fausses": [
+      "La biodiversité est répartie uniformément",
+      "La biodiversité est aléatoire",
+      "La biodiversité ne dépend que de la latitude"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Le nombre d'espèces diminue avec l'altitude. Quel principe ?",
+     "bonne": "Non-aléatoire : la biodiversité suit des gradients géographiques et environnementaux",
+     "fausses": [
+      "Hétérogénéité sans gradient",
+      "Dynamique temporelle uniquement",
+      "Imbrication des paysages"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Un glacier et une forêt tropicale n'ont pas la même biodiversité. Quel principe ?",
+     "bonne": "Hétérogénéité : la biodiversité n'est pas répartie uniformément",
+     "fausses": [
+      "Non-aléatoire uniquement",
+      "Dynamique",
+      "Imbrication"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "Types de paysages et spécificités",
+   "connaissances": [
+    6
+   ],
+   "relier": [
+    {
+     "terme": "Paysage terrestre (landscape)",
+     "def": "Mosaïque d'occupation des sols ; barrières : routes, voies ferrées, urbanisation"
+    },
+    {
+     "terme": "Paysage montagneux (mountainscape)",
+     "def": "Gradient d'altitude et de climat, habitats en îlots, topographie (pente), adaptation locale"
+    },
+    {
+     "terme": "Paysage côtier / marin (seascape)",
+     "def": "Dispersion larvaire par les courants ; populations reliées par l'hydrodynamisme"
+    },
+    {
+     "terme": "Paysage fluvial (riverscape)",
+     "def": "Réseau dendritique ; connectivité contrainte par la structure du réseau et la direction du courant"
+    },
+    {
+     "terme": "Réseau dendritique",
+     "def": "Réseau ramifié, propre aux paysages fluviaux"
+    },
+    {
+     "terme": "Triton alpestre",
+     "def": "Exemple terrestre : résistance paysagère par type d'habitat, divergence génétique cartographiée"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "Quel type de paysage ?",
+     "colonnes": [
+      {
+       "nom": "Terrestre",
+       "elements": [
+        "Routes et voies ferrées comme barrières",
+        "Mosaïque de forêt, cultures et urbain"
+       ]
+      },
+      {
+       "nom": "Montagneux",
+       "elements": [
+        "Gradient d'altitude",
+        "Habitats en îlots (lacs, prairies d'altitude)",
+        "Plantes alpines en adaptation locale"
+       ]
+      },
+      {
+       "nom": "Côtier / marin",
+       "elements": [
+        "Dispersion larvaire par les courants",
+        "Populations reliées par l'hydrodynamisme"
+       ]
+      },
+      {
+       "nom": "Fluvial",
+       "elements": [
+        "Réseau dendritique",
+        "Asymétrie amont-aval",
+        "Barrages et seuils comme barrières"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quelle caractéristique est propre au paysage fluvial ?",
+     "bonne": "Une connectivité contrainte par la structure dendritique et la direction du courant",
+     "fausses": [
+      "La dispersion larvaire par les courants marins",
+      "Un gradient d'altitude dominant",
+      "Des routes et voies ferrées comme barrières principales"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Dans un paysage côtier ou marin, qu'est-ce qui relie surtout les populations ?",
+     "bonne": "L'hydrodynamisme (courants, dispersion larvaire) plutôt que la distance géographique",
+     "fausses": [
+      "Les barrages",
+      "La pente",
+      "L'occupation des sols"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Dans un paysage montagneux, quel facteur influence la dispersion et les flux de gènes ?",
+     "bonne": "La topographie (pente) et le gradient d'altitude",
+     "fausses": [
+      "La direction du courant",
+      "L'hydrodynamisme",
+      "Les voies ferrées"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "Paysage et structuration génétique",
+   "connaissances": [
+    7
+   ],
+   "relier": [
+    {
+     "terme": "Génétique du paysage (Manel 2003)",
+     "def": "Influence des structures éco-paysagères sur la structuration spatiale de la variabilité génétique"
+    },
+    {
+     "terme": "Génomique du paysage",
+     "def": "Génétique du paysage + séquençage haut débit : variation neutre et adaptative"
+    },
+    {
+     "terme": "Approches individu-centrées",
+     "def": "Aucune définition préalable de populations (vs approches populationnelles)"
+    },
+    {
+     "terme": "Dispersion et flux de gènes",
+     "def": "Modulés par barrières, résistance et connectivité : différenciation entre populations"
+    },
+    {
+     "terme": "Taille efficace (Ne)",
+     "def": "Déterminée par la surface d'habitat et les ressources : dérive génétique et diversité"
+    },
+    {
+     "terme": "Sélection",
+     "def": "Gradients environnementaux : adaptation locale"
+    },
+    {
+     "terme": "Colonisation",
+     "def": "Fronts de colonisation : histoire de la structuration génétique"
+    },
+    {
+     "terme": "Temps de latence",
+     "def": "L'impact d'une modification du paysage met du temps à être visible génétiquement"
+    }
+   ],
+   "ordres": [],
+   "classements": [],
+   "qcm": [
+    {
+     "q": "Comment le paysage influence-t-il la différenciation génétique via la dispersion ?",
+     "bonne": "Barrières, résistance et connectivité modulent les flux de gènes et donc la différenciation",
+     "fausses": [
+      "Il ne modifie que la mutation",
+      "Il n'agit que par la sélection",
+      "Il augmente toujours les flux de gènes"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Pourquoi la surface d'habitat compte-t-elle pour la génétique ?",
+     "bonne": "Elle détermine la taille efficace Ne, donc la dérive et la diversité",
+     "fausses": [
+      "Elle fixe le taux de mutation",
+      "Elle supprime la sélection",
+      "Elle ne compte que pour l'IBD"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Une autoroute vient d'être construite : aucun effet génétique n'est détecté. Pourquoi ?",
+     "bonne": "Temps de latence : plusieurs générations sont nécessaires avant un effet détectable",
+     "fausses": [
+      "La barrière n'existe pas",
+      "Les flux de gènes augmentent",
+      "La dérive est nulle"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": [
+    {
+     "titre": "Les structures éco-paysagères agissent sur...",
+     "vraies": [
+      "la dispersion et les flux de gènes",
+      "la taille efficace des populations",
+      "la sélection, via les gradients environnementaux",
+      "l'histoire de colonisation"
+     ],
+     "fausse": "la mutation, et uniquement elle",
+     "expl": "Elles agissent par flux de gènes, Ne (dérive), sélection et colonisation, avec un temps de latence."
+    }
+   ]
+  },
+  {
+   "titre": "Combiner données génétiques, environnementales et spatiales",
+   "connaissances": [
+    8
+   ],
+   "relier": [
+    {
+     "terme": "Du patron au processus",
+     "def": "Cartographier la diversité puis tester quels facteurs l'expliquent"
+    },
+    {
+     "terme": "Facteurs confondus",
+     "def": "Ex. IBD contre barrière : on les sépare grâce aux statistiques spatiales"
+    },
+    {
+     "terme": "Neutre contre adaptatif",
+     "def": "Flux de gènes et dérive contre sélection"
+    },
+    {
+     "terme": "Cas le plus fréquent",
+     "def": "Variables environnementales explicatives, variables génétiques à expliquer"
+    },
+    {
+     "terme": "Applications en conservation",
+     "def": "Planification intégrative, modèles prédictifs, gestion ciblée, suivi éco-évolutif"
+    },
+    {
+     "terme": "Métadonnées",
+     "def": "Localité, date, méthodes : essentielles pour les données génétiques"
+    }
+   ],
+   "ordres": [],
+   "classements": [],
+   "qcm": [
+    {
+     "q": "Pourquoi combiner données génétiques, environnementales et spatiales ?",
+     "bonne": "Passer du patron au processus et séparer l'effet de facteurs confondus",
+     "fausses": [
+      "Éviter de séquencer",
+      "Se passer de statistiques",
+      "Ne mesurer que la diversité"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Dans le cas le plus fréquent, quelles variables sont expliquées ?",
+     "bonne": "Les variables génétiques ; les variables environnementales sont explicatives",
+     "fausses": [
+      "Les variables environnementales",
+      "Les variables spatiales uniquement",
+      "Aucune"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quelle application de conservation découle de cette combinaison ?",
+     "bonne": "Planification intégrative, modèles prédictifs, gestion ciblée, suivi éco-évolutif",
+     "fausses": [
+      "Uniquement l'inventaire des espèces",
+      "Uniquement la cartographie des sols",
+      "Aucune"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "Torgersen et al. 2022 : 4 étapes",
+   "connaissances": [
+    9
+   ],
+   "relier": [
+    {
+     "terme": "Étape 1 · Concepts",
+     "def": "Cadres théoriques, échelle (résolution, couverture, contexte) et connectivité"
+    },
+    {
+     "terme": "Étape 2 · Design",
+     "def": "Triangle questions de gestion, contraintes logistiques, contexte biologique et physico-chimique"
+    },
+    {
+     "terme": "Étape 3 · Données",
+     "def": "Disponibles (bases) ou à collecter (télédétection, modélisation, ADN)"
+    },
+    {
+     "terme": "Étape 4 · Analyse",
+     "def": "Patron ↔ processus (aller-retour), puis visualisation"
+    },
+    {
+     "terme": "Allers-retours",
+     "def": "Les 4 étapes s'enchaînent avec des allers-retours"
+    }
+   ],
+   "ordres": [
+    {
+     "titre": "Les 4 étapes de Torgersen et al. 2022",
+     "etapes": [
+      "Choix des concepts",
+      "Design de l'étude",
+      "Acquisition des données",
+      "Analyses"
+     ],
+     "leurres": [
+      "Publication des résultats",
+      "Validation en laboratoire"
+     ]
+    }
+   ],
+   "classements": [
+    {
+     "titre": "À quelle étape de Torgersen ?",
+     "colonnes": [
+      {
+       "nom": "Concepts",
+       "elements": [
+        "Percolation, circuits, continuum fluvial",
+        "Définir l'échelle et la connectivité"
+       ]
+      },
+      {
+       "nom": "Design",
+       "elements": [
+        "Choisir l'étendue, les organismes, la fréquence, les sites",
+        "Contraintes logistiques"
+       ]
+      },
+      {
+       "nom": "Données",
+       "elements": [
+        "Bases de données disponibles",
+        "Collecte par télédétection ou ADN"
+       ]
+      },
+      {
+       "nom": "Analyse",
+       "elements": [
+        "Aller-retour patron ↔ processus",
+        "Cartes de diversité génétique le long du réseau"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quelle étape consiste à choisir où, quoi et combien échantillonner ?",
+     "bonne": "Le design de l'étude",
+     "fausses": [
+      "Les concepts",
+      "Les données",
+      "L'analyse"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quelle étape fixe l'échelle et la connectivité ?",
+     "bonne": "Les concepts",
+     "fausses": [
+      "Le design",
+      "Les données",
+      "L'analyse"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "Sources de données et données génétiques",
+   "connaissances": [
+    9
+   ],
+   "relier": [
+    {
+     "terme": "Source d'ADN",
+     "def": "Biopsie, échantillon non invasif, musée, ADN environnemental"
+    },
+    {
+     "terme": "Statistiques descriptives",
+     "def": "Richesse, hétérozygotie, nombre d'unités génétiques, Fst, consanguinité F, Ne"
+    },
+    {
+     "terme": "Naïades",
+     "def": "Base de poissons, macroinvertébrés et physico-chimie"
+    },
+    {
+     "terme": "IGN Géoportail",
+     "def": "Photos aériennes"
+    },
+    {
+     "terme": "CORINE Land Cover",
+     "def": "Occupation des sols"
+    },
+    {
+     "terme": "Référentiel des obstacles à l'écoulement",
+     "def": "Plus de 100 000 obstacles, plus de 30 % sans usage, moins de 4 % avec passe à poissons"
+    },
+    {
+     "terme": "INSEE",
+     "def": "Densité humaine"
+    },
+    {
+     "terme": "CHELSA",
+     "def": "Données de climat"
+    },
+    {
+     "terme": "TRY",
+     "def": "Traits des plantes"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "Quelle base pour quelle donnée ?",
+     "colonnes": [
+      {
+       "nom": "Occupation des sols",
+       "elements": [
+        "CORINE Land Cover"
+       ]
+      },
+      {
+       "nom": "Poissons, macroinvertébrés, physico-chimie",
+       "elements": [
+        "Naïades"
+       ]
+      },
+      {
+       "nom": "Densité humaine",
+       "elements": [
+        "INSEE"
+       ]
+      },
+      {
+       "nom": "Obstacles à l'écoulement",
+       "elements": [
+        "Référentiel des obstacles à l'écoulement"
+       ]
+      },
+      {
+       "nom": "Climat",
+       "elements": [
+        "CHELSA"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [],
+   "intrus": []
+  },
+  {
+   "titre": "Échelle, résolution, couverture, densité",
+   "connaissances": [
+    10
+   ],
+   "relier": [
+    {
+     "terme": "Échelle d'étude",
+     "def": "Niveau auquel on étudie le paysage (rivière seule, bassin versant, avec milieux terrestres)"
+    },
+    {
+     "terme": "Couverture spatiale (étendue)",
+     "def": "Surface ou longueur totale couverte par l'étude"
+    },
+    {
+     "terme": "Résolution (grain)",
+     "def": "Taille de l'unité d'observation (ex. longueur d'une section de cours d'eau)"
+    },
+    {
+     "terme": "Densité d'échantillonnage",
+     "def": "Nombre de points ou d'unités échantillonnés par unité d'espace"
+    },
+    {
+     "terme": "Pourquoi c'est crucial",
+     "def": "Ces paramètres doivent correspondre à la question et au processus étudié, et dépendent de la logistique"
+    },
+    {
+     "terme": "Échantillonnage conventionnel",
+     "def": "Quelques sites ponctuels : vision lissée, risque de manquer hotspots et espèces rares"
+    },
+    {
+     "terme": "Approche paysagère",
+     "def": "Échantillonnage continu ou dense : révèle l'hétérogénéité réelle et les hotspots"
+    },
+    {
+     "terme": "Types d'échantillonnage (Rellstab 2015)",
+     "def": "Par catégories, le long d'un gradient ou dispersé (opportuniste)"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "Quelle notion ?",
+     "colonnes": [
+      {
+       "nom": "Échelle",
+       "elements": [
+        "Rivière seule ou bassin versant entier"
+       ]
+      },
+      {
+       "nom": "Couverture spatiale",
+       "elements": [
+        "Tout le cours d'eau ou seulement des sections"
+       ]
+      },
+      {
+       "nom": "Résolution",
+       "elements": [
+        "Longueur d'une section de cours d'eau"
+       ]
+      },
+      {
+       "nom": "Densité d'échantillonnage",
+       "elements": [
+        "Nombre de sites par kilomètre"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "« Longueur d'une section de cours d'eau » correspond à quelle notion ?",
+     "bonne": "La résolution (grain)",
+     "fausses": [
+      "La couverture spatiale",
+      "La densité d'échantillonnage",
+      "L'échelle d'étude"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Cinq sites ponctuels sur 2,5 km. Quel est le risque ?",
+     "bonne": "Vision lissée : manquer des hotspots, des espèces rares et des variations fines",
+     "fausses": [
+      "Surestimer l'hétérogénéité",
+      "Aucun risque",
+      "Biaiser le séquençage"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Comment doivent être choisis l'échelle, la résolution et la couverture ?",
+     "bonne": "En fonction de la question et du processus étudiés, avec les contraintes logistiques",
+     "fausses": [
+      "Au hasard",
+      "Toujours au maximum possible",
+      "Selon la disponibilité de l'espèce uniquement"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": [
+    {
+     "titre": "Approche paysagère contre échantillonnage conventionnel",
+     "vraies": [
+      "L'approche paysagère échantillonne de façon continue ou dense",
+      "Elle révèle les hotspots",
+      "Le conventionnel donne une vision lissée"
+     ],
+     "fausse": "Le conventionnel révèle mieux les variations fines (remontées d'eau souterraine, fosses, radiers)",
+     "expl": "C'est l'approche paysagère qui révèle l'hétérogénéité réelle."
+    }
+   ]
+  },
+  {
+   "titre": "Connectivité : percolation",
+   "connaissances": [
+    11
+   ],
+   "relier": [
+    {
+     "terme": "Connectivité fonctionnelle",
+     "def": "Détermine les déplacements et les flux de gènes entre habitats et populations"
+    },
+    {
+     "terme": "Théorie de la percolation",
+     "def": "Habitats = nœuds, liens = possibilité de déplacement ; empruntée à la physique des milieux poreux"
+    },
+    {
+     "terme": "Seuil de percolation",
+     "def": "Au-delà, la perte d'habitat ou de liens fragmente le réseau : plus de chemin continu"
+    },
+    {
+     "terme": "Intérêt de la percolation",
+     "def": "Mesurer la connectivité fonctionnelle et les taux de migration"
+    }
+   ],
+   "ordres": [],
+   "classements": [],
+   "qcm": [
+    {
+     "q": "Dans la théorie de la percolation en écologie, que représentent nœuds et liens ?",
+     "bonne": "Nœuds : habitats ; liens : possibilité de déplacement",
+     "fausses": [
+      "Nœuds : espèces ; liens : compétition",
+      "Nœuds : gènes ; liens : mutations",
+      "Nœuds : barrières ; liens : routes"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Que se passe-t-il quand la proportion d'habitat ou de liens diminue sous un seuil ?",
+     "bonne": "Le réseau se fragmente : il n'y a plus de chemin continu de bout en bout",
+     "fausses": [
+      "Les flux de gènes augmentent",
+      "Rien, la connectivité est stable",
+      "Le réseau devient dendritique"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "Connectivité : théorie des circuits et résistance",
+   "connaissances": [
+    11
+   ],
+   "relier": [
+    {
+     "terme": "Théorie des circuits (McRae 2008)",
+     "def": "Le paysage est vu comme un circuit électrique"
+    },
+    {
+     "terme": "Résistance",
+     "def": "Opposition d'un habitat au mouvement des organismes (friction paysagère)"
+    },
+    {
+     "terme": "Conductance",
+     "def": "Inverse de la résistance : perméabilité ; en génétique, mesure des migrants échangés"
+    },
+    {
+     "terme": "Résistance effective",
+     "def": "Isolement entre deux nœuds ; intègre tous les chemins ; croît linéairement avec la différenciation à l'équilibre"
+    },
+    {
+     "terme": "Conductance effective",
+     "def": "Connectivité entre deux nœuds ; augmente avec le nombre de chemins ; proportionnelle à la migration"
+    },
+    {
+     "terme": "Courant",
+     "def": "Probabilité de mouvement net attendue pour des marcheurs aléatoires"
+    },
+    {
+     "terme": "Tension (voltage)",
+     "def": "Probabilité qu'un marcheur aléatoire atteigne une destination avant une autre"
+    },
+    {
+     "terme": "Résistance paysagère (Davis 2018)",
+     "def": "Valeur de résistance par cellule de raster selon l'occupation du sol ou le type de milieu"
+    },
+    {
+     "terme": "Valeur 3 (réseau d'eau douce)",
+     "def": "Barrière permanente ou terre"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "Résistance ou conductance ?",
+     "colonnes": [
+      {
+       "nom": "Résistance",
+       "elements": [
+        "Friction paysagère",
+        "Isolement entre deux nœuds (résistance effective)"
+       ]
+      },
+      {
+       "nom": "Conductance",
+       "elements": [
+        "Perméabilité de l'habitat",
+        "Mesure des migrants échangés",
+        "Augmente avec le nombre de chemins"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Quel avantage de la résistance effective sur la distance géographique ?",
+     "bonne": "Elle intègre tous les chemins possibles selon la résistance du paysage",
+     "fausses": [
+      "Elle ne dépend que du plus court chemin",
+      "Elle ignore le paysage",
+      "Elle ne mesure que les barrières"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "La tension (voltage) représente...",
+     "bonne": "La probabilité qu'un marcheur aléatoire atteigne une destination avant une autre",
+     "fausses": [
+      "La résistance d'un habitat",
+      "La taille de la population",
+      "Le nombre de chemins"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Comment varie la résistance effective avec la différenciation génétique à l'équilibre ?",
+     "bonne": "Elle croît linéairement avec elle",
+     "fausses": [
+      "Elle décroît linéairement",
+      "Elle est indépendante",
+      "Elle croît de façon exponentielle"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Dans un réseau d'eau douce, quelle valeur de résistance pour un écoulement pérenne sans entrave ?",
+     "bonne": "1 (les valeurs 2 et 3 sont pour altérations/barrières partielles et barrières permanentes)",
+     "fausses": [
+      "3",
+      "2",
+      "0"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "Patrons spatiaux : IBD, IBE, IBB, IBR, IBF",
+   "connaissances": [
+    12
+   ],
+   "relier": [
+    {
+     "terme": "IBD",
+     "def": "Isolement par la distance (Wright 1943) : la différenciation croît avec la distance ; souvent modèle nul"
+    },
+    {
+     "terme": "IBE",
+     "def": "Isolement par l'environnement : la différenciation croît avec la différence environnementale, indépendamment de la distance"
+    },
+    {
+     "terme": "IBB",
+     "def": "Isolement par les barrières : une barrière réduit les flux de gènes"
+    },
+    {
+     "terme": "IBR",
+     "def": "Isolement par la résistance : la différenciation croît avec la distance de résistance (tous les chemins)"
+    },
+    {
+     "terme": "IBF",
+     "def": "Isolement par le flux : populations connectées ou déconnectées par le courant"
+    },
+    {
+     "terme": "Test de Mantel",
+     "def": "Corrélation entre une matrice de distances génétiques et une matrice de distances géographiques, environnementales ou de résistance"
+    },
+    {
+     "terme": "Colonisation pas à pas",
+     "def": "Stepping-stone : la diversité baisse graduellement le long du front (effets de fondation successifs)"
+    },
+    {
+     "terme": "Corrélations partielles",
+     "def": "Pour tester ensemble IBD, IBE, IBB, IBR, souvent corrélés (ex. G ~ IBB | IBD)"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "Quel patron ?",
+     "colonnes": [
+      {
+       "nom": "IBD",
+       "elements": [
+        "La différenciation croît avec la distance",
+        "Modèle nul"
+       ]
+      },
+      {
+       "nom": "IBE",
+       "elements": [
+        "Variables climatiques ou d'habitat",
+        "Lié à la sélection et à l'adaptation locale"
+       ]
+      },
+      {
+       "nom": "IBB",
+       "elements": [
+        "Barrage ou voie ferrée",
+        "Présence ou absence de barrière"
+       ]
+      },
+      {
+       "nom": "IBR",
+       "elements": [
+        "Distance de résistance",
+        "Théorie des circuits"
+       ]
+      },
+      {
+       "nom": "IBF",
+       "elements": [
+        "Direction du courant",
+        "Asymétrie amont-aval"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Deux populations séparées par un barrage sont plus différenciées que deux populations équidistantes sans barrière. Quel patron ?",
+     "bonne": "IBB",
+     "fausses": [
+      "IBD",
+      "IBE",
+      "IBF"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "La différenciation augmente avec la différence de climat entre sites, indépendamment de la distance. Quel patron ?",
+     "bonne": "IBE, lié à la sélection et à l'adaptation locale",
+     "fausses": [
+      "IBD",
+      "IBB",
+      "IBR"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Pourquoi tester IBD, IBB et IBR avec des corrélations partielles ?",
+     "bonne": "Ils sont souvent corrélés entre eux (par exemple la distance est confondue avec l'environnement)",
+     "fausses": [
+      "Parce qu'ils ne se mesurent pas",
+      "Parce que le test de Mantel est invalide",
+      "Parce que l'IBD n'existe pas"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quel patron sert souvent de modèle nul ?",
+     "bonne": "IBD",
+     "fausses": [
+      "IBE",
+      "IBB",
+      "IBR"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Dans un réseau fluvial, populations « connectées par le courant » ou non. Quel patron ?",
+     "bonne": "IBF",
+     "fausses": [
+      "IBD",
+      "IBE",
+      "IBB"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": [
+    {
+     "titre": "IBD, IBE, IBB, IBR",
+     "vraies": [
+      "IBD : la différenciation augmente avec la distance",
+      "IBB : une barrière réduit les flux de gènes",
+      "IBR : intègre tous les chemins selon la résistance du paysage",
+      "IBE : la différenciation augmente avec la différence environnementale"
+     ],
+     "fausse": "IBE : la différenciation est indépendante de l'environnement",
+     "expl": "L'IBE relie différenciation et différence environnementale (sélection, adaptation locale)."
+    }
+   ]
+  },
+  {
+   "titre": "Mécanismes de la structuration spatiale",
+   "connaissances": [
+    13
+   ],
+   "relier": [
+    {
+     "terme": "Flux de gènes / migration",
+     "def": "Homogénéise les populations ; sa réduction augmente la différenciation ; peut être asymétrique"
+    },
+    {
+     "terme": "Isolement",
+     "def": "Limite les échanges : moins de diversité locale, plus de différenciation"
+    },
+    {
+     "terme": "Dérive génétique",
+     "def": "Perte aléatoire d'allèles, plus forte si Ne est petit : moins de diversité, plus de différenciation"
+    },
+    {
+     "terme": "Processus de colonisation",
+     "def": "Effets de fondation successifs : baisse graduelle de la diversité le long du front"
+    },
+    {
+     "terme": "Sélection",
+     "def": "Adaptation locale aux gradients environnementaux : différenciation aux loci sélectionnés"
+    },
+    {
+     "terme": "Mutation et spéciation",
+     "def": "Nouvelle variation, à plus long terme"
+    },
+    {
+     "terme": "Variation neutre",
+     "def": "Reflète flux de gènes et dérive"
+    },
+    {
+     "terme": "Variation adaptative",
+     "def": "Reflète sélection et adaptation locale"
+    },
+    {
+     "terme": "Dérive écologique",
+     "def": "Équivalent, au niveau des espèces, de la dérive génétique"
+    },
+    {
+     "terme": "Compétition",
+     "def": "Équivalent, au niveau des espèces, de la sélection"
+    },
+    {
+     "terme": "Dispersion",
+     "def": "Équivalent, au niveau des espèces, du flux de gènes"
+    },
+    {
+     "terme": "Spéciation",
+     "def": "Équivalent, au niveau des espèces, de la mutation"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "Plus de différenciation ou moins ?",
+     "colonnes": [
+      {
+       "nom": "Plus de différenciation",
+       "elements": [
+        "Isolement des populations",
+        "Réduction des flux de gènes",
+        "Dérive dans de petites populations"
+       ]
+      },
+      {
+       "nom": "Moins de différenciation",
+       "elements": [
+        "Flux de gènes importants",
+        "Migration élevée entre populations"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Population isolée de petite taille efficace. Conséquence attendue ?",
+     "bonne": "Dérive forte : perte de diversité et augmentation de la différenciation",
+     "fausses": [
+      "Diversité accrue",
+      "Homogénéisation avec les voisines",
+      "Adaptation locale systématique"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Une colonisation pas à pas à partir d'un refuge produit...",
+     "bonne": "Une baisse graduelle de la diversité le long du front (effets de fondation successifs)",
+     "fausses": [
+      "Une diversité maximale au front",
+      "Une différenciation nulle",
+      "Une augmentation de Ne"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quelle variation reflète la sélection et l'adaptation locale ?",
+     "bonne": "La variation adaptative",
+     "fausses": [
+      "La variation neutre",
+      "La variation due au flux de gènes",
+      "La variation due à la dérive"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "Paysages fluviaux : DIGD et différenciation",
+   "connaissances": [
+    14
+   ],
+   "relier": [
+    {
+     "terme": "Continuum fluvial (Vannote 1980)",
+     "def": "Modèle descriptif longitudinal : diversité α augmente vers l'aval"
+    },
+    {
+     "terme": "« Small but mighty » (Finn 2011)",
+     "def": "Diversité β plus forte en amont (petits cours d'eau isolés), diminue vers l'aval"
+    },
+    {
+     "terme": "Mid-Domain Effect",
+     "def": "Dans un domaine borné, les modèles nuls donnent plus d'espèces dans la partie intermédiaire"
+    },
+    {
+     "terme": "Perturbation intermédiaire",
+     "def": "Diversité spécifique maximale à des niveaux de perturbation intermédiaires"
+    },
+    {
+     "terme": "DIGD",
+     "def": "Downstream Increase in Genetic Diversity : la diversité génétique augmente vers l'aval"
+    },
+    {
+     "terme": "Différenciation vers l'amont",
+     "def": "Populations amont plus isolées donc plus différenciées"
+    },
+    {
+     "terme": "DIGD : asymétrie de flux",
+     "def": "Dispersion passive vers l'aval : accumulation de diversité à l'aval, amont plus isolé"
+    },
+    {
+     "terme": "DIGD : Ne",
+     "def": "L'aval offre plus d'habitat : Ne plus grande, moins de dérive ; amont : petites populations"
+    },
+    {
+     "terme": "DIGD : colonisation",
+     "def": "Colonisation de l'aval vers l'amont pas à pas : pertes successives de diversité vers l'amont"
+    },
+    {
+     "terme": "Méta-analyse du DIGD (N = 79)",
+     "def": "Effet significatif chez poissons, mollusques, arthropodes, agnathes ; exceptions : plantes et amphibiens"
+    }
+   ],
+   "ordres": [],
+   "classements": [],
+   "qcm": [
+    {
+     "q": "Quels processus peuvent expliquer un DIGD ?",
+     "bonne": "Asymétrie de flux de gènes, Ne plus grande à l'aval, colonisation pas à pas (seuls ou combinés)",
+     "fausses": [
+      "Uniquement la sélection",
+      "Uniquement la mutation",
+      "La dispersion active vers l'amont"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Un DIGD s'observe-t-il chez tous les groupes ?",
+     "bonne": "Non : globalement oui, mais plantes et amphibiens font exception",
+     "fausses": [
+      "Oui, universellement",
+      "Seulement chez les plantes",
+      "Seulement chez les poissons"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quelle diversité est attendue plus forte en amont selon « small but mighty » ?",
+     "bonne": "La diversité β (différenciation entre sites)",
+     "fausses": [
+      "La diversité α (richesse locale)",
+      "Aucune",
+      "Les deux, également"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Pourquoi l'amont est-il plus différencié ?",
+     "bonne": "Populations plus isolées, petites, soumises à une forte dérive et à des flux faibles",
+     "fausses": [
+      "Forte migration entre populations amont",
+      "Grande taille efficace",
+      "Colonisation récente depuis l'amont"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": [
+    {
+     "titre": "Processus pouvant générer un DIGD",
+     "vraies": [
+      "Asymétrie de flux de gènes amont/aval",
+      "Différentiel de tailles efficaces",
+      "Processus de colonisation",
+      "Des combinaisons de ces processus"
+     ],
+     "fausse": "Dispersion active massive vers l'amont",
+     "expl": "Les trois processus (flux, Ne, colonisation) agissent seuls ou combinés."
+    }
+   ]
+  },
+  {
+   "titre": "Paysages fluviaux : courbe en cloche",
+   "connaissances": [
+    14
+   ],
+   "relier": [
+    {
+     "terme": "Courbe en cloche",
+     "def": "Richesse allélique maximale au milieu du gradient amont-aval, plus faible aux extrémités"
+    },
+    {
+     "terme": "Explication de la cloche",
+     "def": "Au milieu (confluences), brassage maximal : beaucoup de croisements, allèles différents qui se rencontrent"
+    },
+    {
+     "terme": "Hypothèses candidates",
+     "def": "Connectivité dendritique, perturbations, mid-domain effect, ou les trois"
+    },
+    {
+     "terme": "Baetis rhodani",
+     "def": "Exemple de courbe en cloche (Alp 2012)"
+    },
+    {
+     "terme": "Gammarus fossarum",
+     "def": "Exemple de DIGD (Alp 2012)"
+    },
+    {
+     "terme": "Barbatula barbatula",
+     "def": "Loche franche : courbe en cloche (Garonne-Dordogne, Paz-Vinas 2018)"
+    },
+    {
+     "terme": "Chevaine, goujon, vairon",
+     "def": "Poissons de la Garonne-Dordogne avec DIGD (Squalius, Gobio, Phoxinus)"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "DIGD ou courbe en cloche ?",
+     "colonnes": [
+      {
+       "nom": "DIGD",
+       "elements": [
+        "Diversité génétique croissante vers l'aval",
+        "Gammarus fossarum",
+        "Chevaine, goujon et vairon"
+       ]
+      },
+      {
+       "nom": "Courbe en cloche",
+       "elements": [
+        "Diversité maximale au milieu du réseau",
+        "Baetis rhodani",
+        "Loche franche (Barbatula barbatula)",
+        "Brassage aux confluences"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "La diversité génétique est maximale au milieu du réseau, aux confluences. Quel patron ?",
+     "bonne": "La courbe en cloche",
+     "fausses": [
+      "Le DIGD",
+      "Une IBD pure",
+      "L'effet Wahlund"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Pourquoi la diversité est-elle maximale au milieu du réseau ?",
+     "bonne": "Les confluences y favorisent un brassage maximal : de nombreux croisements entre allèles différents",
+     "fausses": [
+      "La sélection y est plus faible",
+      "La taille efficace y est nulle",
+      "Les populations y sont isolées"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quelle espèce illustre la courbe en cloche dans la Garonne-Dordogne ?",
+     "bonne": "La loche franche (Barbatula barbatula)",
+     "fausses": [
+      "Le chevaine",
+      "Le goujon",
+      "Le vairon"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "Modèles nuls et simulations",
+   "connaissances": [
+    15
+   ],
+   "relier": [
+    {
+     "terme": "Modèle nul",
+     "def": "Modèle minimal (ici seulement la structure spatiale) servant de référence pour juger un patron observé"
+    },
+    {
+     "terme": "Intérêt du modèle nul",
+     "def": "Tester des hypothèses et éviter de sur-interpréter un patron ; ce n'est pas « la réalité »"
+    },
+    {
+     "terme": "Modèle nul de la courbe en cloche",
+     "def": "Migration symétrique, dèmes de même taille, pas de colonisation, seule la connectivité dendritique"
+    },
+    {
+     "terme": "Résultat de Paz-Vinas et Blanchet 2015",
+     "def": "La connectivité dendritique suffit à produire une courbe en cloche"
+    },
+    {
+     "terme": "Taux de migration élevé",
+     "def": "Aplatit la courbe en cloche"
+    },
+    {
+     "terme": "Simulations (Prunier 2014)",
+     "def": "Estimer le temps de latence entre construction d'un ouvrage et effet génétique détectable"
+    },
+    {
+     "terme": "Triton alpestre",
+     "def": "A6 (1969) et LGV (1981) : seul l'IBD est significatif ; l'A6 semble perméable aux flux de gènes"
+    },
+    {
+     "terme": "Intérêt des simulations",
+     "def": "Tester si un effet est détectable, estimer le délai, comparer des scénarios (flux, Ne, colonisation)"
+    }
+   ],
+   "ordres": [],
+   "classements": [],
+   "qcm": [
+    {
+     "q": "Une courbe en cloche est observée en rivière. Que dit le modèle nul ?",
+     "bonne": "La connectivité dendritique seule suffit à la produire : il faut comparer au modèle nul avant d'invoquer d'autres causes",
+     "fausses": [
+      "Elle prouve une sélection divergente",
+      "Elle prouve un Ne différentiel",
+      "Elle exclut toute connectivité"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Simulations de Prunier : au bout de combien de temps l'effet de l'A6 serait-il détectable ?",
+     "bonne": "Environ 35 ans (la LGV demanderait environ 58 ans)",
+     "fausses": [
+      "Dès la première génération",
+      "Environ 5 ans",
+      "Jamais"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Que montre le résultat empirique chez le triton alpestre ?",
+     "bonne": "Seul l'IBD est significatif, pas d'effet des barrières : l'A6 semble perméable aux flux de gènes",
+     "fausses": [
+      "Un fort IBB dû à l'A6",
+      "Un fort IBB dû à la LGV",
+      "Une courbe en cloche"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Pourquoi un modèle nul est-il utile ?",
+     "bonne": "Il sert de niveau zéro de comparaison pour ne pas sur-interpréter un patron observé",
+     "fausses": [
+      "Il décrit la réalité",
+      "Il remplace les données",
+      "Il supprime la dérive"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": [
+    {
+     "titre": "Modèle nul de la courbe en cloche",
+     "vraies": [
+      "Taux de migration symétrique",
+      "Dèmes de même taille",
+      "Pas de colonisation",
+      "Seule la connectivité dendritique est prise en compte"
+     ],
+     "fausse": "Il inclut un Ne différentiel entre amont et aval",
+     "expl": "Le modèle nul ne contient que la structure spatiale du réseau."
+    }
+   ]
+  },
+  {
+   "titre": "SGDC : diversité spécifique et génétique",
+   "connaissances": [
+    16
+   ],
+   "relier": [
+    {
+     "terme": "SGDC",
+     "def": "Species-Genetic Diversity Correlation : corrélation entre diversité génétique intra-population et diversité spécifique intra-communauté"
+    },
+    {
+     "terme": "Effets parallèles",
+     "def": "Les caractéristiques de la localité agissent séparément et dans le même sens sur les deux diversités"
+    },
+    {
+     "terme": "Effets causals",
+     "def": "La diversité d'un niveau influence l'autre"
+    },
+    {
+     "terme": "Diversité spécifique vers génétique",
+     "def": "Modifie la sélection et les interactions"
+    },
+    {
+     "terme": "Diversité génétique vers spécifique",
+     "def": "Permet la coexistence de plus d'espèces"
+    },
+    {
+     "terme": "Tests de la SGDC",
+     "def": "α : richesse allélique contre richesse spécifique ; β : Fst ou D contre dissimilarité des communautés"
+    },
+    {
+     "terme": "Fourtune 2016",
+     "def": "Garonne-Dordogne, 4 poissons : corrélations α positives ; β positives seulement chez loche et goujon"
+    },
+    {
+     "terme": "Seymour 2016",
+     "def": "Macroinvertébrés suisses : corrélations α absentes ou négatives"
+    },
+    {
+     "terme": "Taberlet 2012",
+     "def": "27 plantes alpines : pas de SGDC"
+    },
+    {
+     "terme": "Manel 2020",
+     "def": "Poissons d'eau douce mondiaux : corrélation positive (r = 0,36) mais dispersion importante"
+    },
+    {
+     "terme": "SEM",
+     "def": "Analyses causales distinguant l'effet des variables paysagères"
+    },
+    {
+     "terme": "Message clé du SGDC",
+     "def": "Ce qui est vrai dans un bassin et pour un taxon ne l'est pas forcément ailleurs"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "Effets parallèles ou causals ?",
+     "colonnes": [
+      {
+       "nom": "Effets parallèles",
+       "elements": [
+        "L'aire de la localité agit sur les deux diversités",
+        "L'isolement agit sur les deux diversités",
+        "Pas de lien direct entre les deux diversités"
+       ]
+      },
+      {
+       "nom": "Effets causals",
+       "elements": [
+        "La diversité génétique permet la coexistence de plus d'espèces",
+        "La diversité spécifique modifie la sélection"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Fourtune 2016 : corrélations α positives chez les 4 poissons. Quel mécanisme invoqué ?",
+     "bonne": "Des effets parallèles (isolement, aire, composition de l'eau)",
+     "fausses": [
+      "Des effets causals uniquement",
+      "Une sélection divergente",
+      "Aucun"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Macroinvertébrés (Seymour 2016) : pas de corrélation α positive. Conclusion ?",
+     "bonne": "La SGDC ne se généralise pas : elle dépend du taxon, de l'échelle et des variables paysagères",
+     "fausses": [
+      "La SGDC est universelle",
+      "L'étude est invalide",
+      "Ils n'ont pas de diversité génétique"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quelle corrélation globale chez les poissons d'eau douce (Manel 2020) ?",
+     "bonne": "Positive (r = 0,36) mais avec une dispersion importante",
+     "fausses": [
+      "Nulle",
+      "Négative",
+      "Parfaite"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": [
+    {
+     "titre": "Limites de la SGDC",
+     "vraies": [
+      "Elle dépend du taxon",
+      "Elle dépend de l'échelle",
+      "Elle dépend des variables paysagères actives"
+     ],
+     "fausse": "Elle est toujours positive et générale",
+     "expl": "Le résultat dépend du taxon, de l'échelle et des variables paysagères : on ne généralise pas sans tester."
+    }
+   ]
+  }
+ ]
+}

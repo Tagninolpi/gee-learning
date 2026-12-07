@@ -1,0 +1,1289 @@
+{
+ "nom": "Indices F, estimation, STRUCTURE · M. Fablet",
+ "groupes": [
+  {
+   "titre": "Indices de Wright : idée générale",
+   "connaissances": [
+    1
+   ],
+   "relier": [
+    {
+     "terme": "Indices de Wright",
+     "def": "Mesurent un écart à la panmixie (Hardy-Weinberg) à un niveau : individu, sous-population, population totale"
+    },
+    {
+     "terme": "Équilibre de Hardy-Weinberg",
+     "def": "Population idéale (effectif infini, panmixie, ni migration, ni sélection, ni mutation) : fréquences constantes"
+    },
+    {
+     "terme": "Population de Wright-Fisher",
+     "def": "Effectif limité et constant : la composition génétique change d'une génération à l'autre"
+    },
+    {
+     "terme": "Dérive génétique",
+     "def": "Changement aléatoire des fréquences d'une génération à l'autre, plus fort si Ne est petit"
+    },
+    {
+     "terme": "Ne (taille efficace)",
+     "def": "Taille de la population idéale qui donnerait le même F après le même nombre de générations"
+    },
+    {
+     "terme": "Panmixie",
+     "def": "Les gamètes fusionnent au hasard : génotypes en proportions de Hardy-Weinberg"
+    }
+   ],
+   "ordres": [],
+   "classements": [],
+   "qcm": [],
+   "intrus": []
+  },
+  {
+   "titre": "f : écart à la panmixie",
+   "connaissances": [
+    1
+   ],
+   "relier": [
+    {
+     "terme": "f",
+     "def": "Corrélation entre gamètes qui fusionnent : écart à la panmixie, par locus, entre -1 et 1"
+    },
+    {
+     "terme": "Pourquoi standardiser f ?",
+     "def": "Pour obtenir un coefficient borné entre -1 et 1, comparable d'un locus à l'autre"
+    },
+    {
+     "terme": "f = 0",
+     "def": "Panmixie"
+    },
+    {
+     "terme": "f > 0",
+     "def": "Déficit d'hétérozygotes (consanguinité, autofécondation, homogamie)"
+    },
+    {
+     "terme": "f < 0",
+     "def": "Excès d'hétérozygotes (évitement de la consanguinité)"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "Valeur de f : que signifie-t-elle ?",
+     "colonnes": [
+      {
+       "nom": "f = 0",
+       "elements": [
+        "Panmixie",
+        "Génotypes en proportions de Hardy-Weinberg"
+       ]
+      },
+      {
+       "nom": "f > 0",
+       "elements": [
+        "Déficit d'hétérozygotes",
+        "Autofécondation",
+        "Homogamie"
+       ]
+      },
+      {
+       "nom": "f < 0",
+       "elements": [
+        "Excès d'hétérozygotes",
+        "Évitement de la consanguinité"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Une population présente f < 0 à un locus. Que peut-on en déduire ?",
+     "bonne": "Un excès d'hétérozygotes, par exemple par évitement des unions entre apparentés",
+     "fausses": [
+      "Un déficit d'hétérozygotes dû à la consanguinité",
+      "Une panmixie parfaite",
+      "Une forte différenciation entre sous-populations"
+     ],
+     "expl": "f < 0 signifie un excès d'hétérozygotes par rapport à Hardy-Weinberg."
+    },
+    {
+     "q": "Une population de plantes pratique l'autofécondation. Quel signe pour f ?",
+     "bonne": "f > 0 : déficit d'hétérozygotes",
+     "fausses": [
+      "f < 0",
+      "f = 0",
+      "f = -1"
+     ],
+     "expl": "L'autofécondation produit un déficit d'hétérozygotes."
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "F : coefficient de consanguinité",
+   "connaissances": [
+    1
+   ],
+   "relier": [
+    {
+     "terme": "F",
+     "def": "Probabilité que les deux allèles d'un individu à un locus soient identiques par descendance (autozygotie)"
+    },
+    {
+     "terme": "Individu consanguin",
+     "def": "Individu dont F est différent de 0"
+    },
+    {
+     "terme": "Fmoy",
+     "def": "Moyenne des F individuels sur une population : reflète la dérive, pas le système d'appariement"
+    },
+    {
+     "terme": "Évolution de F",
+     "def": "Croît vers 1 avec les générations, d'autant plus vite que la population est petite"
+    },
+    {
+     "terme": "Autozygotie",
+     "def": "Deux allèles identiques par descendance"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "f ou F ?",
+     "colonnes": [
+      {
+       "nom": "f",
+       "elements": [
+        "Écart à la panmixie",
+        "Population, par locus",
+        "Valeurs de -1 à 1",
+        "Reflète le choix des partenaires"
+       ]
+      },
+      {
+       "nom": "F",
+       "elements": [
+        "Probabilité d'autozygotie",
+        "Individu (Fmoy pour la population)",
+        "Valeurs de 0 à 1",
+        "Reflète la parenté cumulée et la taille de la population"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Colonie religieuse des Grandes Plaines : Fmoy = 0,0255 mais f = -0,0615 au locus M/N. Comment l'expliquer ?",
+     "bonne": "Population très petite donc F élevé, mais unions consanguines socialement évitées donc excès d'hétérozygotes (f < 0)",
+     "fausses": [
+      "Les deux indices mesurent la même chose : il y a une erreur de mesure",
+      "Forte migration qui annule la consanguinité",
+      "Sélection en faveur des homozygotes"
+     ],
+     "expl": "F reflète la dérive dans une petite population ; f reflète le choix des partenaires."
+    },
+    {
+     "q": "Tristan da Cunha (île fondée par 20 personnes) : tabou de l'inceste. Que dire de f et F ?",
+     "bonne": "f < 0 à cause de l'évitement, mais F augmente quand même car la population est très petite",
+     "fausses": [
+      "f > 0 et F proche de 0",
+      "f = 0 et F = 0",
+      "F diminue car le tabou protège de la dérive"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Fmoy mesure...",
+     "bonne": "La dérive génétique (parenté cumulée selon la taille de population)",
+     "fausses": [
+      "Le système d'appariement",
+      "La différenciation entre sous-populations",
+      "Le flux de gènes"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": [
+    {
+     "titre": "f et F",
+     "vraies": [
+      "f mesure le système d'appariement",
+      "F est une probabilité d'autozygotie",
+      "Fmoy croît avec les générations dans une petite population isolée"
+     ],
+     "fausse": "f et F mesurent toujours la même chose et ont toujours le même signe",
+     "expl": "Ils peuvent diverger : colonie des Grandes Plaines, Tristan da Cunha."
+    }
+   ]
+  },
+  {
+   "titre": "Fst et migration",
+   "connaissances": [
+    1
+   ],
+   "relier": [
+    {
+     "terme": "Fst",
+     "def": "Valeur d'équilibre de Fmoy avec migration m : rapport entre flux de gènes et dérive"
+    },
+    {
+     "terme": "Fst (autre lecture)",
+     "def": "Proportion de la variation génétique due aux différences entre sous-populations"
+    },
+    {
+     "terme": "Fst proche de 0",
+     "def": "Pas de différenciation : flux de gènes importants"
+    },
+    {
+     "terme": "Fst élevé",
+     "def": "Différenciation significative entre sous-populations"
+    },
+    {
+     "terme": "Fst très élevé",
+     "def": "Absence de flux de gènes"
+    },
+    {
+     "terme": "Homo sapiens (Fst = 0,15)",
+     "def": "Espèce la moins différenciée des primates"
+    },
+    {
+     "terme": "Chimpanzé (Fst = 0,32)",
+     "def": "Plus différenciée que l'humain"
+    },
+    {
+     "terme": "Gorille (Fst = 0,38)",
+     "def": "Plus différenciée que l'humain et que le chimpanzé"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "Primates : Fst faible ou plus élevé ?",
+     "colonnes": [
+      {
+       "nom": "Moins différenciée",
+       "elements": [
+        "Homo sapiens"
+       ]
+      },
+      {
+       "nom": "Plus différenciées",
+       "elements": [
+        "Chimpanzé",
+        "Gorille"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Fst très proche de 0 entre deux populations. Interprétation ?",
+     "bonne": "Pas de différenciation : flux de gènes importants",
+     "fausses": [
+      "Absence totale de flux de gènes",
+      "Forte dérive",
+      "Forte consanguinité"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Fst très élevé entre deux populations. Interprétation ?",
+     "bonne": "Absence de flux de gènes entre elles",
+     "fausses": [
+      "Panmixie",
+      "Flux de gènes importants",
+      "Aucune dérive"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quelle espèce de primate est la moins différenciée entre populations ?",
+     "bonne": "L'humain (Fst = 0,15)",
+     "fausses": [
+      "Le chimpanzé (Fst = 0,32)",
+      "Le gorille (Fst = 0,38)",
+      "Elles sont identiques"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "fst : variance des fréquences et effet Wahlund",
+   "connaissances": [
+    1
+   ],
+   "relier": [
+    {
+     "terme": "fst",
+     "def": "Définie par la variance des fréquences alléliques entre sous-populations"
+    },
+    {
+     "terme": "Effet Wahlund",
+     "def": "Déficit d'hétérozygotes dans l'ensemble alors que chaque sous-population est en HW"
+    },
+    {
+     "terme": "fst en hétérozygoties",
+     "def": "Compare l'hétérozygotie attendue dans la population totale (Ht) à celle des sous-populations (Hs)"
+    },
+    {
+     "terme": "Plus les fréquences varient",
+     "def": "Plus fst est grand"
+    },
+    {
+     "terme": "Fst et fst",
+     "def": "Fst : identité par descendance ; fst : variance des fréquences, plus sensible aux événements récents"
+    }
+   ],
+   "ordres": [],
+   "classements": [],
+   "qcm": [
+    {
+     "q": "Deux séries de fréquences de même moyenne p̄ = 0,46 : (0,39 ; 0,47 ; 0,54) et (0,20 ; 0,50 ; 0,70). Laquelle a le fst le plus grand ?",
+     "bonne": "La seconde, car les fréquences varient davantage entre sous-populations",
+     "fausses": [
+      "La première",
+      "Les deux, car p̄ est identique",
+      "Impossible à dire sans fis"
+     ],
+     "expl": "Le cours donne fst = 0,015 pour la première et 0,170 pour la seconde."
+    },
+    {
+     "q": "Quelle différence entre Fst et fst ?",
+     "bonne": "Fst reflète l'identité par descendance, fst la variance des fréquences (plus sensible aux événements récents)",
+     "fausses": [
+      "Fst est un test, fst est une valeur",
+      "Fst concerne les individus, fst les régions",
+      "Aucune dans aucun cas"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "fis, fst, fit : la hiérarchie",
+   "connaissances": [
+    1
+   ],
+   "relier": [
+    {
+     "terme": "fis",
+     "def": "Individus / sous-population : écart à la panmixie à l'intérieur des sous-populations"
+    },
+    {
+     "terme": "fst",
+     "def": "Sous-populations / total : différenciation due aux différences de fréquences"
+    },
+    {
+     "terme": "fit",
+     "def": "Individus / total : écart global à Hardy-Weinberg"
+    },
+    {
+     "terme": "Décomposition de fit",
+     "def": "Une part due aux appariements locaux (fis) et une part due à la structuration (fst)"
+    },
+    {
+     "terme": "Hi, Hs, Ht",
+     "def": "Hétérozygotie observée (I), attendue sous panmixie locale (S), attendue totale (T)"
+    },
+    {
+     "terme": "fis > 0",
+     "def": "Déficit d'hétérozygotes dans les sous-populations (consanguinité locale)"
+    },
+    {
+     "terme": "fis < 0",
+     "def": "Excès d'hétérozygotes dans les sous-populations"
+    },
+    {
+     "terme": "fis = 0 et fst > 0",
+     "def": "Effet Wahlund pur : fit = fst"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "fis, fst ou fit ?",
+     "colonnes": [
+      {
+       "nom": "fis",
+       "elements": [
+        "Individus contre sous-population",
+        "Appariements locaux",
+        "Consanguinité locale"
+       ]
+      },
+      {
+       "nom": "fst",
+       "elements": [
+        "Sous-populations contre total",
+        "Différences de fréquences entre sous-populations",
+        "Différenciation"
+       ]
+      },
+      {
+       "nom": "fit",
+       "elements": [
+        "Individus contre total",
+        "Écart global à Hardy-Weinberg"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "fis = 0 et fst > 0. Qu'observe-t-on au niveau global ?",
+     "bonne": "Un déficit d'hétérozygotes global (effet Wahlund) sans consanguinité locale ; fit = fst",
+     "fausses": [
+      "Aucun écart à Hardy-Weinberg",
+      "Une forte consanguinité locale",
+      "Un excès d'hétérozygotes"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Une valeur de fis nettement positive indique...",
+     "bonne": "Un déficit d'hétérozygotes dans les sous-populations (consanguinité locale)",
+     "fausses": [
+      "Une forte différenciation entre sous-populations",
+      "Un excès d'hétérozygotes",
+      "Une panmixie dans les sous-populations"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quel indice quantifie la différenciation entre sous-populations ?",
+     "bonne": "fst",
+     "fausses": [
+      "fis",
+      "fit",
+      "F"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quel indice décrit l'écart global à HW de la population totale ?",
+     "bonne": "fit",
+     "fausses": [
+      "fis",
+      "fst",
+      "Fmoy"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "Méthode de Cockerham",
+   "connaissances": [
+    2
+   ],
+   "relier": [
+    {
+     "terme": "Méthode de Cockerham",
+     "def": "ANOVA hiérarchique des fréquences alléliques, modèle à effets aléatoires"
+    },
+    {
+     "terme": "Méthode des moments",
+     "def": "Composantes de variance estimées en égalant les carrés moyens observés à leurs espérances"
+    },
+    {
+     "terme": "Effet de sous-population (a)",
+     "def": "Composante de variance entre sous-populations"
+    },
+    {
+     "terme": "Effet de l'individu (b)",
+     "def": "Composante de variance entre individus au sein des sous-populations"
+    },
+    {
+     "terme": "Effet intra-individu (w)",
+     "def": "Variance entre les 2 allèles d'un diploïde"
+    },
+    {
+     "terme": "Notations de Cockerham",
+     "def": "f = fis, θ = fst, F = fit (≠ f et F de Wright)"
+    },
+    {
+     "terme": "Maximum de vraisemblance",
+     "def": "Beaucoup de calculs, estimations biaisées mais de variance plus faible ; très utilisée"
+    },
+    {
+     "terme": "Estimation bayésienne",
+     "def": "Très long en calcul, mais permet de prendre en compte de nombreux paramètres"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "Quelle méthode d'estimation ?",
+     "colonnes": [
+      {
+       "nom": "Méthode des moments (Cockerham)",
+       "elements": [
+        "ANOVA hiérarchique sur les fréquences alléliques",
+        "Carrés moyens égalés à leurs espérances"
+       ]
+      },
+      {
+       "nom": "Maximum de vraisemblance",
+       "elements": [
+        "Beaucoup de calculs",
+        "Estimations biaisées mais de variance plus faible"
+       ]
+      },
+      {
+       "nom": "Estimation bayésienne",
+       "elements": [
+        "Très long en calcul",
+        "Permet de prendre en compte de nombreux paramètres"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Dans les notations de Cockerham, θ correspond à...",
+     "bonne": "fst",
+     "fausses": [
+      "fis",
+      "fit",
+      "Au F de Wright (probabilité d'autozygotie)"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Dans les notations de Cockerham, f correspond à...",
+     "bonne": "fis",
+     "fausses": [
+      "fst",
+      "fit",
+      "Au F de Wright (probabilité d'autozygotie)"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Quelle est la méthode d'estimation de Cockerham ?",
+     "bonne": "Une ANOVA hiérarchique des fréquences alléliques (méthode des moments)",
+     "fausses": [
+      "Un test du χ² d'homogénéité",
+      "Une inférence bayésienne de K groupes",
+      "Un calcul de distances entre haplotypes"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "AMOVA",
+   "connaissances": [
+    2
+   ],
+   "relier": [
+    {
+     "terme": "AMOVA",
+     "def": "Analysis of Molecular Variance : ANOVA hiérarchique sur une matrice de distances entre haplotypes"
+    },
+    {
+     "terme": "Statistiques Φ",
+     "def": "Analogues des statistiques F fournis par l'AMOVA"
+    },
+    {
+     "terme": "ΦCT",
+     "def": "Variance entre régions (continents) sur la variance totale"
+    },
+    {
+     "terme": "ΦSC",
+     "def": "Variance entre populations au sein des régions"
+    },
+    {
+     "terme": "ΦST",
+     "def": "Variance entre toutes les populations sur la variance totale"
+    },
+    {
+     "terme": "Codage des haplotypes",
+     "def": "Vecteur de 0 et 1 (ex. polymorphisme de restriction, 1 = marqueur présent)"
+    },
+    {
+     "terme": "Distance entre haplotypes",
+     "def": "Carré de la différence des vecteurs, éventuellement pondéré (taux de mutation, liens entre sites)"
+    },
+    {
+     "terme": "Cockerham contre AMOVA",
+     "def": "Cockerham travaille sur des fréquences alléliques, l'AMOVA sur des distances moléculaires"
+    },
+    {
+     "terme": "AMOVA de l'ADNmt humain",
+     "def": "ΦCT = 0,220 ; ΦSC = 0,044 ; ΦST = 0,246 (Excoffier 1992)"
+    }
+   ],
+   "ordres": [
+    {
+     "titre": "Principe de l'AMOVA",
+     "etapes": [
+      "Coder chaque haplotype en vecteur de 0 et 1",
+      "Calculer les distances au carré entre paires d'haplotypes",
+      "Former la matrice de distances et la découper par niveaux",
+      "ANOVA hiérarchique sur cette matrice",
+      "Déduire les composantes de variance et les Φ"
+     ],
+     "leurres": [
+      "Calculer les fréquences alléliques par locus",
+      "Estimer K par maximum de vraisemblance"
+     ]
+    }
+   ],
+   "classements": [],
+   "qcm": [
+    {
+     "q": "Excoffier 1992 (ADNmt humain) : ΦCT = 0,220 et ΦSC = 0,044. Que conclure ?",
+     "bonne": "Environ 22 % de la variation est entre continents ; la différenciation entre populations d'un même continent est bien plus faible",
+     "fausses": [
+      "Presque toute la variation est entre populations d'un même continent",
+      "Il n'y a aucune structuration géographique",
+      "Les continents ne diffèrent pas"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Sur quel type de données l'AMOVA convient-elle ?",
+     "bonne": "Tout type de données moléculaires (haplotypes, séquences)",
+     "fausses": [
+      "Uniquement des SNP bialléliques",
+      "Uniquement des traits quantitatifs",
+      "Uniquement des fréquences alléliques"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "ΦCT mesure...",
+     "bonne": "La part de variance entre régions (continents) sur la variance totale",
+     "fausses": [
+      "La variance entre individus",
+      "La variance entre populations au sein des régions",
+      "La probabilité d'autozygotie"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "Tester la significativité",
+   "connaissances": [
+    2
+   ],
+   "relier": [
+    {
+     "terme": "Fst n'est pas une statistique",
+     "def": "Sa valeur seule ne dit rien (dépend de la taille des échantillons) : il faut un test"
+    },
+    {
+     "terme": "Test du χ² d'homogénéité",
+     "def": "Compare les distributions alléliques observées à celles attendues sous homogénéité ; méthode ancienne"
+    },
+    {
+     "terme": "Test par permutations",
+     "def": "Le plus utilisé : on permute les individus entre populations et on recalcule Fst"
+    },
+    {
+     "terme": "H0 des permutations",
+     "def": "Absence de structuration"
+    },
+    {
+     "terme": "p-value (permutations)",
+     "def": "Proportion des Fst permutés supérieurs ou égaux au Fst observé"
+    },
+    {
+     "terme": "Pourquoi permuter pour l'AMOVA ?",
+     "def": "Normalité non remplie (distances entre vecteurs de 0 et 1) : distribution nulle construite par assignation aléatoire"
+    },
+    {
+     "terme": "Détection de sélection",
+     "def": "Un locus est suspecté sous sélection si son Fst diffère de celui des loci neutres"
+    }
+   ],
+   "ordres": [
+    {
+     "titre": "Test de significativité par permutations",
+     "etapes": [
+      "Calculer le Fst observé",
+      "Permuter aléatoirement les individus entre populations",
+      "Recalculer le Fst à chaque permutation",
+      "Obtenir la distribution du Fst sous H0",
+      "p-value : proportion des Fst permutés supérieurs ou égaux à l'observé"
+     ],
+     "leurres": [
+      "Calculer le χ² avec (nb populations − 1)(nb allèles − 1) ddl",
+      "Retenir le K de vraisemblance maximale"
+     ]
+    }
+   ],
+   "classements": [],
+   "qcm": [
+    {
+     "q": "Un Fst vaut 0,03. Est-ce suffisant pour conclure à une différenciation ?",
+     "bonne": "Non : Fst n'est pas une statistique, il faut un test de significativité (par permutations)",
+     "fausses": [
+      "Oui, toute valeur différente de 0 est une différenciation",
+      "Oui si Fst est inférieur à 0,05",
+      "Non, il faut seulement plus de loci"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Pourquoi l'AMOVA est-elle testée par permutations ?",
+     "bonne": "La normalité n'est pas satisfaite : la distribution nulle est construite en assignant les individus au hasard",
+     "fausses": [
+      "Car l'AMOVA ne fournit pas de variance",
+      "Car il y a trop de loci",
+      "Car les permutations sont plus rapides que l'ANOVA"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Que représente la p-value d'un test par permutations ?",
+     "bonne": "La proportion des Fst permutés supérieurs ou égaux au Fst observé",
+     "fausses": [
+      "La probabilité que H0 soit fausse",
+      "La proportion de loci neutres",
+      "Le nombre d'individus permutés"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "À quoi sert la permutation des individus entre populations ?",
+     "bonne": "À détruire toute structuration pour obtenir la distribution du Fst sous H0",
+     "fausses": [
+      "À augmenter la taille de l'échantillon",
+      "À estimer K",
+      "À corriger la sélection"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "Cadre et limites de Fst",
+   "connaissances": [
+    3
+   ],
+   "relier": [
+    {
+     "terme": "Cadre de Fst",
+     "def": "Migration en archipel à faible taux m, mutation IAM, µ << m, locus neutre, équilibre atteint"
+    },
+    {
+     "terme": "IAM",
+     "def": "Infinite Allele Model : chaque mutation crée un nouvel allèle absent de la population"
+    },
+    {
+     "terme": "SMM",
+     "def": "Stepwise Mutation Model : la mutation ajoute ou retire une unité de répétition"
+    },
+    {
+     "terme": "Homoplasie",
+     "def": "Mutation qui recrée un allèle déjà présent : deux allèles de même taille aux histoires distinctes"
+    },
+    {
+     "terme": "Limite : sélection",
+     "def": "Un locus sélectionné a un Fst différent de la référence neutre (utile pour les scans, biais pour les flux)"
+    },
+    {
+     "terme": "Limite : forte diversité allélique",
+     "def": "Ht et Hs proches de 1 : Fst reste faible même sans allèle commun entre populations"
+    },
+    {
+     "terme": "Limite : hypothèses",
+     "def": "Migration non faible, mutation non négligeable ou IAM inadapté : d'où les variantes"
+    }
+   ],
+   "ordres": [],
+   "classements": [],
+   "qcm": [
+    {
+     "q": "Quelle hypothèse de Fst est violée par les microsatellites ?",
+     "bonne": "Le modèle IAM : µ élevé et homoplasie",
+     "fausses": [
+      "La neutralité des loci",
+      "La diploïdie",
+      "L'équilibre de Hardy-Weinberg"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Fst d'un locus sélectionné : conséquence ?",
+     "bonne": "Il diffère du Fst de référence neutre : utile pour les scans, mais biaise la mesure de flux de gènes",
+     "fausses": [
+      "Il est toujours nul",
+      "Il est identique à celui des loci neutres",
+      "Il mesure mieux les flux de gènes"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Allèles nombreux et différents dans toutes les populations. Que vaut Fst ?",
+     "bonne": "Faible, même sans allèle commun, car Ht et Hs sont tous deux proches de 1",
+     "fausses": [
+      "Élevé car les allèles sont différents",
+      "Égal à 1",
+      "Impossible à calculer"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": [
+    {
+     "titre": "Cadre de Fst (Wright)",
+     "vraies": [
+      "Migration en archipel à faible taux",
+      "Locus neutre",
+      "Taux de mutation très inférieur au taux de migration",
+      "Équilibre atteint entre dérive et migration"
+     ],
+     "fausse": "Taux de mutation élevé avec homoplasie fréquente",
+     "expl": "Un µ élevé et l'homoplasie sortent du cadre IAM."
+    }
+   ]
+  },
+  {
+   "titre": "Choisir l'indice selon le marqueur",
+   "connaissances": [
+    3
+   ],
+   "relier": [
+    {
+     "terme": "Fst / θ (Weir et Cockerham)",
+     "def": "Variance des fréquences ; marqueurs peu mutables, cadre IAM, faible diversité allélique (ex. SNP)"
+    },
+    {
+     "terme": "Gst (Nei 1973)",
+     "def": "Généralisation à plusieurs allèles ; inadapté en forte diversité allélique ; peu utilisé aujourd'hui"
+    },
+    {
+     "terme": "G'st (Hedrick 2005)",
+     "def": "Gst standardisé par sa valeur maximale possible"
+    },
+    {
+     "terme": "D (Jost 2008)",
+     "def": "Proportion de diversité allélique entre populations ; forte diversité allélique, conservation"
+    },
+    {
+     "terme": "Rst (Slatkin 1995)",
+     "def": "Utilise la taille des allèles (SMM), indépendant du taux de mutation : microsatellites"
+    },
+    {
+     "terme": "Qst (Spitze 1993)",
+     "def": "Variance génétique additive entre populations sur la variance additive totale : traits quantitatifs"
+    },
+    {
+     "terme": "Φst",
+     "def": "Fst intégrant la distance moléculaire entre allèles, estimé par AMOVA : haplotypes, séquences"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "Quel indice pour cette situation ?",
+     "colonnes": [
+      {
+       "nom": "Fst (θ)",
+       "elements": [
+        "SNP biallélique",
+        "Marqueur peu mutable"
+       ]
+      },
+      {
+       "nom": "D ou G'st",
+       "elements": [
+        "Beaucoup d'allèles par locus",
+        "Forte diversité allélique"
+       ]
+      },
+      {
+       "nom": "Rst",
+       "elements": [
+        "Microsatellites",
+        "Mutation par pas"
+       ]
+      },
+      {
+       "nom": "Φst (AMOVA)",
+       "elements": [
+        "Haplotypes",
+        "Séquences",
+        "Données hiérarchiques (régions, populations)"
+       ]
+      },
+      {
+       "nom": "Qst",
+       "elements": [
+        "Trait quantitatif",
+        "Détection de sélection sur un trait"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Vous avez génotypé des microsatellites. Quel indice de différenciation choisir ?",
+     "bonne": "Rst (cadre SMM, indépendant du taux de mutation)",
+     "fausses": [
+      "Fst de Wright, qui convient à tous les marqueurs",
+      "Qst",
+      "Gst de Nei"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Locus à nombreux allèles très différents entre populations : Fst reste faible. Quelle alternative ?",
+     "bonne": "D de Jost ou G'st de Hedrick",
+     "fausses": [
+      "Gst de Nei",
+      "Rst",
+      "Qst"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Séquences d'ADN organisées en régions et populations. Quel indice ?",
+     "bonne": "Φst via l'AMOVA",
+     "fausses": [
+      "Rst",
+      "Gst",
+      "fis"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Pourquoi Gst est-il inadapté en forte diversité allélique ?",
+     "bonne": "La relation entre diversité totale, intra et inter n'est pas additive (Jost propose D, additif)",
+     "fausses": [
+      "Parce qu'il ignore la taille des allèles",
+      "Parce qu'il exige des traits quantitatifs",
+      "Parce qu'il est biaisé par la sélection"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Qui propose G'st et comment le définir ?",
+     "bonne": "Hedrick : Gst divisé par sa valeur maximale possible (Gst standardisé)",
+     "fausses": [
+      "Jost : proportion de diversité entre populations",
+      "Slatkin : indépendant du taux de mutation",
+      "Nei : généralisation à plusieurs allèles"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": [
+    {
+     "titre": "Microsatellites",
+     "vraies": [
+      "Ce sont des répétitions en tandem de nombre variable",
+      "Leur taux de mutation µ peut être très élevé",
+      "Une mutation peut recréer un allèle déjà présent (homoplasie)"
+     ],
+     "fausse": "Le cadre IAM s'applique parfaitement : Fst est le meilleur indice",
+     "expl": "L'homoplasie et µ élevé sortent du cadre IAM : on utilise Rst."
+    }
+   ]
+  },
+  {
+   "titre": "Qst : traits quantitatifs",
+   "connaissances": [
+    3
+   ],
+   "relier": [
+    {
+     "terme": "Qst",
+     "def": "Proportion de variance génétique additive d'un trait due aux différences entre populations"
+    },
+    {
+     "terme": "Variance entre populations",
+     "def": "Variance génétique additive entre populations, au numérateur de Qst"
+    },
+    {
+     "terme": "Variance intra-population",
+     "def": "Variance génétique additive au sein des populations"
+    },
+    {
+     "terme": "Qst = fst",
+     "def": "Trait neutre, entièrement additif, même taux de mutation que les autres loci"
+    },
+    {
+     "terme": "Qst > fst",
+     "def": "Sélection diversifiante (avec plus de 20 populations)"
+    },
+    {
+     "terme": "Qst < fst",
+     "def": "Sélection stabilisatrice (avec plus de 20 populations)"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "Qst comparé à fst : conclusion",
+     "colonnes": [
+      {
+       "nom": "Qst > fst",
+       "elements": [
+        "Sélection diversifiante"
+       ]
+      },
+      {
+       "nom": "Qst < fst",
+       "elements": [
+        "Sélection stabilisatrice"
+       ]
+      },
+      {
+       "nom": "Qst = fst",
+       "elements": [
+        "Trait neutre, additif, même taux de mutation"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Qst nettement supérieur au fst neutre (plus de 20 populations). Interprétation ?",
+     "bonne": "Sélection diversifiante sur le trait",
+     "fausses": [
+      "Sélection stabilisatrice",
+      "Trait neutre",
+      "Fort flux de gènes"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Qst nettement inférieur au fst neutre. Interprétation ?",
+     "bonne": "Sélection stabilisatrice sur le trait",
+     "fausses": [
+      "Sélection diversifiante",
+      "Trait neutre",
+      "Dérive plus forte sur le trait"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "À quelles conditions Qst = fst ?",
+     "bonne": "Trait neutre, variation entièrement additive, même taux de mutation que les autres loci",
+     "fausses": [
+      "Toujours",
+      "Seulement si plus de 20 populations",
+      "Seulement si le trait est sélectionné"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  },
+  {
+   "titre": "STRUCTURE : principe",
+   "connaissances": [
+    4
+   ],
+   "relier": [
+    {
+     "terme": "STRUCTURE (Pritchard 2000)",
+     "def": "Assigne des individus à des groupes sans définir les populations à l'avance"
+    },
+    {
+     "terme": "K",
+     "def": "Nombre de groupes : le seul paramètre fixé par l'utilisateur"
+    },
+    {
+     "terme": "Approche bayésienne",
+     "def": "Probabilité d'appartenance de chaque individu à chacun des K groupes"
+    },
+    {
+     "terme": "Barre verticale",
+     "def": "Un individu, coloré selon ses probabilités d'appartenance"
+    },
+    {
+     "terme": "Choix de K",
+     "def": "Comparer plusieurs K et retenir celui de log-vraisemblance moyenne maximale"
+    },
+    {
+     "terme": "Avantage sur Fst",
+     "def": "Les contours des populations ressortent des données au lieu d'être fixés a priori"
+    },
+    {
+     "terme": "Découpage a priori (Fst)",
+     "def": "Peut être mauvais : on décide d'abord des populations"
+    }
+   ],
+   "ordres": [
+    {
+     "titre": "Utiliser STRUCTURE",
+     "etapes": [
+      "Choisir K, le nombre de groupes",
+      "Calcul bayésien des probabilités d'appartenance de chaque individu",
+      "Représentation en barres colorées",
+      "Comparer plusieurs valeurs de K",
+      "Retenir le K de vraisemblance maximale"
+     ],
+     "leurres": [
+      "Définir à l'avance les contours des populations",
+      "Calculer le Fst par paires de populations"
+     ]
+    }
+   ],
+   "classements": [],
+   "qcm": [
+    {
+     "q": "Que choisit l'utilisateur dans STRUCTURE ?",
+     "bonne": "Seulement K ; les contours des groupes sont inférés",
+     "fausses": [
+      "Les contours des populations",
+      "Le Fst",
+      "Les individus de référence"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Pourquoi utiliser STRUCTURE plutôt que Fst ?",
+     "bonne": "Il évite de fixer a priori le découpage en populations : il ressort des données",
+     "fausses": [
+      "Il est plus rapide à calculer",
+      "Il fournit directement une p-value",
+      "Il supprime l'effet de la sélection"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": [
+    {
+     "titre": "STRUCTURE",
+     "vraies": [
+      "L'utilisateur fixe le nombre de groupes K",
+      "Les résultats sont des probabilités d'appartenance",
+      "K est comparé par maximum de vraisemblance",
+      "Les contours des groupes sont inférés à partir des génotypes"
+     ],
+     "fausse": "L'utilisateur doit définir les populations à l'avance",
+     "expl": "Seul K est fixé ; les contours ressortent des données."
+    }
+   ]
+  },
+  {
+   "titre": "STRUCTURE : interpréter les résultats",
+   "connaissances": [
+    4
+   ],
+   "relier": [
+    {
+     "terme": "Barres d'une seule couleur",
+     "def": "Individu assigné sans ambiguïté à un groupe"
+    },
+    {
+     "terme": "Barres mêlant plusieurs couleurs",
+     "def": "Appartenance incertaine ou individu issu d'un mélange entre groupes"
+    },
+    {
+     "terme": "Barres identiques pour tous",
+     "def": "Pas de structuration : un seul groupe (K = 1)"
+    },
+    {
+     "terme": "Blocs de couleurs nettement séparés",
+     "def": "Structuration forte"
+    },
+    {
+     "terme": "Scinque (Oligosoma grande)",
+     "def": "Forte structuration, K = 2 : populations selon le lieu et l'habitat"
+    },
+    {
+     "terme": "Phoque moine (Monachus schauinslandi)",
+     "def": "Pas de structuration, K = 1"
+    },
+    {
+     "terme": "Log-vraisemblance moyenne",
+     "def": "Critère de choix de K : on retient la plus haute, donc la moins négative"
+    }
+   ],
+   "ordres": [],
+   "classements": [
+    {
+     "titre": "Que dit le graphique STRUCTURE ?",
+     "colonnes": [
+      {
+       "nom": "Pas de structure (K = 1)",
+       "elements": [
+        "Toutes les barres identiques",
+        "Phoque moine",
+        "Mêmes probabilités d'appartenance pour tous les individus"
+       ]
+      },
+      {
+       "nom": "Forte structuration",
+       "elements": [
+        "Blocs de couleurs nettement séparés",
+        "Scinque (K = 2)",
+        "Individus assignés sans ambiguïté"
+       ]
+      },
+      {
+       "nom": "Individus d'origine ambiguë",
+       "elements": [
+        "Barres mélangeant plusieurs couleurs",
+        "Flux de gènes ou mélange entre groupes"
+       ]
+      }
+     ]
+    }
+   ],
+   "qcm": [
+    {
+     "q": "Mean log(LK) : K=2 : −2553,2 ; K=3 : −2331,9 ; K=4 : −2402,9 ; K=5 : −2476,3. Quel K retenir ?",
+     "bonne": "K = 3 (log-vraisemblance maximale, la moins négative)",
+     "fausses": [
+      "K = 2, le plus petit",
+      "K = 5, le plus grand",
+      "K = 4, qui suit le maximum"
+     ],
+     "expl": "La vraisemblance remonte jusqu'à K = 3 puis redescend : ajouter des groupes n'améliore plus l'explication des données."
+    },
+    {
+     "q": "Toutes les barres d'un graphique STRUCTURE sont identiques. Interprétation ?",
+     "bonne": "Pas de structuration : un seul groupe (K = 1), comme chez le phoque moine",
+     "fausses": [
+      "Forte structuration",
+      "Flux de gènes nuls",
+      "Erreur de calcul"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Deux blocs de couleurs nettement séparés, barres unicolores. Interprétation ?",
+     "bonne": "Forte structuration : individus assignés sans ambiguïté à deux groupes (K = 2)",
+     "fausses": [
+      "Absence de structure",
+      "Individus tous issus d'un mélange",
+      "K mal choisi"
+     ],
+     "expl": ""
+    },
+    {
+     "q": "Des barres mêlant plusieurs couleurs signifient...",
+     "bonne": "Une appartenance incertaine ou des individus issus d'un mélange entre groupes",
+     "fausses": [
+      "Un groupe unique",
+      "Une absence de variation génétique",
+      "Des individus consanguins"
+     ],
+     "expl": ""
+    }
+   ],
+   "intrus": []
+  }
+ ]
+}
